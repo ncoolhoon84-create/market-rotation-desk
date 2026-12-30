@@ -1,32 +1,26 @@
 {
-  "updated_at": "2026-12-29T18:44:36.104411+00:00",
+  "updated_at": "2026-12-30T03:27:34.032591+00:00",
   "indices": [
     {
       "group": "주요지수",
       "name": "KOSPI",
       "ticker": "^KS11",
-      "price": 5139.09,
-      "prev_close": 5246.43,
-      "change": -107.34,
-      "pct_change": -2.05,
-      "volume": 200900,
-      "momentum_20d": 4.54,
-      "momentum_5d": -0.22,
+      "price": 5162.42,
+      "prev_close": 5238.44,
+      "change": -76.02,
+      "pct_change": -1.45,
+      "volume": 87253,
+      "momentum_20d": -2.31,
+      "momentum_5d": -0.21,
       "obv_signal": "매도세 약",
-      "flow": "중립",
+      "flow": "자금 유출",
       "flow_basis": "외국인 수급(선행지표)",
       "investor_flow": {
-        "date": "2026-12-29",
-        "individual": 523748695457,
-        "institution": -87946721063,
-        "foreign": -417992876906,
+        "date": "2026-12-30",
+        "individual": 783877231026,
+        "institution": -519752438480,
+        "foreign": -263944387811,
         "recent5_days": [
-          {
-            "date": "2026-12-22",
-            "individual": 983258415070,
-            "institution": 7982875663,
-            "foreign": -1124320286923
-          },
           {
             "date": "2026-12-23",
             "individual": -1004378217370,
@@ -50,48 +44,54 @@
             "individual": 523748695457,
             "institution": -87946721063,
             "foreign": -417992876906
+          },
+          {
+            "date": "2026-12-30",
+            "individual": 783877231026,
+            "institution": -519752438480,
+            "foreign": -263944387811
           }
         ],
         "weekly_summary": {
           "individual": {
-            "net_buy": -2983535290618,
-            "growth_pct": -2205.8,
-            "prior5_sum": -129393560584
+            "net_buy": -3182916474662,
+            "growth_pct": -277.3,
+            "prior5_sum": -843548830819
           },
           "institution": {
-            "net_buy": 4236398934833,
-            "growth_pct": 36.7,
-            "prior5_sum": 3099108862901
+            "net_buy": 3708663620690,
+            "growth_pct": 32.0,
+            "prior5_sum": 2809696125078
           },
           "foreign": {
-            "net_buy": -1390473605782,
-            "growth_pct": 71.4,
-            "prior5_sum": -4866002857928
+            "net_buy": -530097706670,
+            "growth_pct": 83.3,
+            "prior5_sum": -3182167575034
           }
         },
-        "foreign_recent5_sum": -1390473605782,
-        "foreign_streak_days": 1,
-        "foreign_zscore": 0.1,
+        "foreign_recent5_sum": -530097706670,
+        "foreign_streak_days": 2,
+        "foreign_zscore": 0.22,
         "individual_trend": "순매도 우위",
         "institution_trend": "순매수 우위",
         "foreign_trend": "순매도 우위",
-        "trend_summary": "개인 최근 5거래일 순매도 우위 · 기관 최근 5거래일 순매수 우위 · 외국인 최근 5거래일 순매도 우위 (1일 연속, 평소 대비 강도 0.1)"
+        "trend_summary": "개인 최근 5거래일 순매도 우위 · 기관 최근 5거래일 순매수 우위 · 외국인 최근 5거래일 순매도 우위 (2일 연속, 평소 대비 강도 0.22)"
       },
       "cycle": "-",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWeA2mfBhqb5s3dUzvF, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCX8pK8hN1up1ZH2AX5, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
+        {
+          "title": "2027년 코스피 전망, 성장률 4.1%에도 주가가 내릴 수 있는 이유 - 미디어원",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11d0pSRU1FNm9PS3pxVGpKSlB3Vl82eUZERUhtNnI3eEJtUzVSV2tiUFc0Y0hfQ0VlZThERlBLMWM0S2xqMXBndWI3TG02V2hhSHFGM1RPTDFCSG1EWi1ZclpHNFRoRjZhVlZ0SzExSXp3a1dQQWlxdnNzeW8?oc=5"
+        },
+        {
+          "title": "올해 폐장일 코스피, 장 초반 1%대 하락…미국 금리·반도체 악재 - 시사뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zRUdtbEx5TFJHdWJYa0NUVU5CVzlRUUswQUJ5NV9ZamZXRy1Fa0lGNl9ja05Ea1Y3NTV3NXk0amk4SUFYX21mUDZkb2pGZTBnOHlKMWZRZnNVQWpTUnZqNC0tQQ?oc=5"
+        },
         {
           "title": "[마감시황] 美 쿠바 공습에도 저가매수 유입…코스피 1.93% 상승 - 뉴스핌",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LeG1hNWFHZGVaSERPTFowbHJhZXFnNzhfYjB4SkpHY1dmemhIUlY1ZVpfMWR1Mk1WZElwSEt2Mk1tYVVHV2xMcEdZQ2dWbGNrdWJJYjdQbW9nVUpt?oc=5"
-        },
-        {
-          "title": "코스피 1%대 상승세 지속…코스닥도 강세 - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MWG0yVVBlcHVJdUhZMkJER1NHSmoxN3RYaVJwRVRkYmFTTXotcWFwdkI1MmtUeENLMkFHZkRsT3A4RTFkQS1NVF9oelR3TmNkc1U1YzMzWFNXQmJ4NXZ4UW1BZkRZRU0?oc=5"
-        },
-        {
-          "title": "“내가 팔면 오르던데”…올해도 개미들 ‘매도 징크스’ 통했나 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMVHRaRUptZGpLWVB4WURoMmVKQ3F5cVNxX0FnUGNYVzJ5VGZ3dFhWbnVSc3EzcDVIbmZWV2hfTXNxd1V0Vno2clNkOC1pSEVUTkE?oc=5"
         }
       ]
     },
@@ -99,28 +99,22 @@
       "group": "주요지수",
       "name": "코스닥",
       "ticker": "^KQ11",
-      "price": 737.7,
-      "prev_close": 737.23,
-      "change": 0.47,
-      "pct_change": 0.06,
-      "volume": 503100,
-      "momentum_20d": 4.05,
-      "momentum_5d": -1.23,
-      "obv_signal": "매도세 강",
+      "price": 772.75,
+      "prev_close": 761.8,
+      "change": 10.95,
+      "pct_change": 1.44,
+      "volume": 325217,
+      "momentum_20d": 5.61,
+      "momentum_5d": 3.83,
+      "obv_signal": "매수세 강",
       "flow": "자금 유입",
       "flow_basis": "외국인 수급(선행지표)",
       "investor_flow": {
-        "date": "2026-12-29",
-        "individual": -177945052945,
-        "institution": 52997738693,
-        "foreign": 169733640578,
+        "date": "2026-12-30",
+        "individual": -94183013156,
+        "institution": 70932663526,
+        "foreign": 4066456914,
         "recent5_days": [
-          {
-            "date": "2026-12-22",
-            "individual": 307229758584,
-            "institution": -146207281472,
-            "foreign": -175196921762
-          },
           {
             "date": "2026-12-23",
             "individual": 104201958548,
@@ -144,48 +138,54 @@
             "individual": -177945052945,
             "institution": 52997738693,
             "foreign": 169733640578
+          },
+          {
+            "date": "2026-12-30",
+            "individual": -94183013156,
+            "institution": 70932663526,
+            "foreign": 4066456914
           }
         ],
         "weekly_summary": {
           "individual": {
-            "net_buy": -147185146336,
-            "growth_pct": -245.8,
-            "prior5_sum": 100937087267
+            "net_buy": -548597918076,
+            "growth_pct": -248.3,
+            "prior5_sum": 369866659672
           },
           "institution": {
-            "net_buy": 39554118230,
-            "growth_pct": -89.7,
-            "prior5_sum": 383066818351
+            "net_buy": 256694063228,
+            "growth_pct": 105.3,
+            "prior5_sum": 125025023882
           },
           "foreign": {
-            "net_buy": 131808308514,
-            "growth_pct": 130.9,
-            "prior5_sum": -426023322248
+            "net_buy": 311071687190,
+            "growth_pct": 166.6,
+            "prior5_sum": -467208561189
           }
         },
-        "foreign_recent5_sum": 131808308514,
-        "foreign_streak_days": 3,
-        "foreign_zscore": 0.24,
+        "foreign_recent5_sum": 311071687190,
+        "foreign_streak_days": 4,
+        "foreign_zscore": 0.46,
         "individual_trend": "순매도 우위",
         "institution_trend": "순매수 우위",
         "foreign_trend": "순매수 우위",
-        "trend_summary": "개인 최근 5거래일 순매도 우위 · 기관 최근 5거래일 순매수 우위 · 외국인 최근 5거래일 순매수 우위 (3일 연속, 평소 대비 강도 0.24)"
+        "trend_summary": "개인 최근 5거래일 순매도 우위 · 기관 최근 5거래일 순매수 우위 · 외국인 최근 5거래일 순매수 우위 (4일 연속, 평소 대비 강도 0.46)"
       },
-      "cycle": "-",
+      "cycle": "현재 싸이클",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWeKx57KBWqCX62T6dg, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCXHHoFvjiKLXdKCj9t, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
+        {
+          "title": "[2026 코스닥 결산①] '삼천닥' 꿈꾸다 600선 추락…반토막 난 성장주의 꿈 - 프라임경제",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9na3BCdzRKNmFRTjUzX25jRFpFdkIyWEJyS0tDLU1CM1Y5TnVtNGNUbDNWUFJBNjBhbmRjRWdTRm9Vakp2OHFUTWpjMTdHSHNqMUFPMHdFU2xpcTU3ckl6cQ?oc=5"
+        },
+        {
+          "title": "[개장시황] 올해 마지막 거래일…코스피 약세·코스닥 보합권 출발 - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PTFBvVTdLbHpaeVU3YkhjRVhlOFBzNk1qTXlkYW9Vd3h5WTBEVzI0b0MtSzZrbzlqeEFNUVZsdkhKWFA0Y1AyOTFaUThRTnJCZWwwMFdrb1pGeWFy?oc=5"
+        },
         {
           "title": "[특징주] 안랩, 8거래일만에 하락 마감…코스닥 시총 9위(종합) - 연합뉴스",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMeV9qTWVWRUR0aUFOMEJrOVMya3lzTkxiSDRMZ21QdVNhZ1hacndWNDhhc2l3LWd1SGJFaWJla2ZqSWF5NDlGM2J2MXY0ckJudWJVd1ZSeXI1TFnSAWBBVV95cUxObm5rcElFQTZnaGo2NXllN3VWM2FzYmRoNC1fQUVGTjBJM3VZdjcxclktWkxfd3NDTThqYVd1YWxnZEwydVRXVnVRdjdaUVNiZTUzVXgtcHJLeG0wNExCcFQ?oc=5"
-        },
-        {
-          "title": "코스피 1%대 상승세 지속…코스닥도 강세 - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MWG0yVVBlcHVJdUhZMkJER1NHSmoxN3RYaVJwRVRkYmFTTXotcWFwdkI1MmtUeENLMkFHZkRsT3A4RTFkQS1NVF9oelR3TmNkc1U1YzMzWFNXQmJ4NXZ4UW1BZkRZRU0?oc=5"
-        },
-        {
-          "title": "안철수, 1년 만에 6100억 벌었는데…거침없던 주가 '급제동' - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uNjdpM204dHVtM0pwaU5LLS1aLVN0THFGVUhKaC13RmtoOVpVQ2Z4enYtWDhkSk5UV2pwMjVfNi1RTW8weFZsTkJlVEtoQWNoMy1lUS1QMDh0QQ?oc=5"
         }
       ]
     },
@@ -193,28 +193,28 @@
       "group": "주요지수",
       "name": "나스닥",
       "ticker": "^IXIC",
-      "price": 24904.46,
+      "price": 24936.33,
       "prev_close": 25090.63,
-      "change": -186.18,
-      "pct_change": -0.74,
-      "volume": 4405010000,
-      "momentum_20d": 1.74,
-      "momentum_5d": -0.45,
+      "change": -154.3,
+      "pct_change": -0.61,
+      "volume": 6649702000,
+      "momentum_20d": 1.87,
+      "momentum_5d": -0.32,
       "obv_signal": "매도세 강",
       "flow": "중립",
       "flow_basis": "가격 모멘텀(후행지표)",
       "investor_flow": null,
       "cycle": "-",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWeW248969DdTipQesn, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCXRMyCTvXWnuRzpejY, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
-          "title": "Anthropic 주가, 오늘 상승한 이유는? - Investing.com 한국어",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93cE03bDFfNUc1VFZ4eV96NUxGakZiRGRyNGpUWWN0MjdrZnVoWFdYVzBIc1FTaVpHajdncU9RZzZzOU03OUhtS3F5a1ZfS3JVZnZZal9TSWZnNHBJTmlqMGg5MjJ2Uk9hVlR0M3ViSDBUS1VRMFVj?oc=5"
+          "title": "마이크론 4.54% 급락·알파벳 1.6%↓…나스닥 2만5000선 내줘 - 메트로신문",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkRFZlbnRvM1FXYWhvUzNXUUd4MGo0NE9WbGt3a3dRcnBLeUp1MmphcURMWW9fOWJpZ1Uwc1NiT0doRWMzYnV6VFBscVJBdzYtSFIwWE5DbUcwRjdlZDFESQ?oc=5"
         },
         {
-          "title": "액시엄 솔루션스, 플렉스서 분사…나스닥 정식 거래 첫날 S&P500 편입 - 마켓인",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByYlRoSVVCUlpqdW10ZlN0LWNTSzRUYTY3NFhpdFcwSENmaGY2SUtoMjNoMnZDZHhXaVZoMkV4NkJ0bWxyTXZ0cHgzbkJCQTdyVmJRdS1sUjJNRHV5WTl4REJMMHBuaWllcllRcjVsMi1HSVU?oc=5"
+          "title": "[뉴욕증시] 나스닥 2만5000 내줘…구글 코드 탈취 여파 - 자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15enMxVllRTmN5b0IyX1dzSlBLRDh4eHg1QU1CUEhib2JZT2lpMk1KVmowVFZUbHJUUFFJRWxvZWdheUdWRWZ5eGNXNTlvSGM5Yk5pZ042WU4weE1PZjZ3S0NRVzA3WHFn?oc=5"
         },
         {
           "title": "SK하이닉스, ADR·본주 가격 격차 40%대…나스닥 상장 효과 제한적 - 산경투데이",
@@ -226,20 +226,20 @@
       "group": "주요지수",
       "name": "나스닥 선물",
       "ticker": "NQ=F",
-      "price": 28015.5,
+      "price": 28087.0,
       "prev_close": 28184.75,
-      "change": -169.25,
-      "pct_change": -0.6,
-      "volume": 280235,
-      "momentum_20d": 3.38,
-      "momentum_5d": -0.57,
+      "change": -97.75,
+      "pct_change": -0.35,
+      "volume": 27273,
+      "momentum_20d": 3.64,
+      "momentum_5d": -0.32,
       "obv_signal": "매도세 강",
       "flow": "자금 유입",
       "flow_basis": "가격 모멘텀(후행지표)",
       "investor_flow": null,
       "cycle": "-",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWefhE11yX93UWeaV3t, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCXZStivshqzyPptfnb, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
           "title": "뉴욕증시 프리뷰, 주가 선물 반등...엔비디아 9% 급등·나스닥100 선물 3.6%↑ - 뉴스핌",
@@ -259,32 +259,32 @@
       "group": "주요지수",
       "name": "S&P 500",
       "ticker": "^GSPC",
-      "price": 7377.56,
+      "price": 7393.4,
       "prev_close": 7418.97,
-      "change": -41.41,
-      "pct_change": -0.56,
-      "volume": 842547479,
-      "momentum_20d": 0.45,
-      "momentum_5d": 0.39,
+      "change": -25.57,
+      "pct_change": -0.34,
+      "volume": 1845033000,
+      "momentum_20d": 0.66,
+      "momentum_5d": 0.6,
       "obv_signal": "매수세 약",
       "flow": "중립",
       "flow_basis": "가격 모멘텀(후행지표)",
       "investor_flow": null,
       "cycle": "-",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWer6Hwzh4p2PcMh2Lt, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCXhnCXMjVRRtrJaEQi, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
+        {
+          "title": "뉴욕증시 S&P500·다우 '데드크로스'…산타랠리 기대감 약화 - 산경투데이",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnNG5oNEpRdmEzbGN0SmRVVzNhalUtRzNaUFpkTDMtc3c0VHk4TmVTRHNQZ09jNVFRYUxTaEhVSlVjUTBjTDZvYWxhVEhpN1Z5YkdmaWlnOUotamZJcmlzM2R6amZBR1FaZ19wQzQxYTTSAXRBVV95cUxOZ2Utc0xULXlJMkd6b1Z6SEs4UVVndXVvcEJhbmlFTHBiQk52MmlFaHFLd2hZX0stVkY5aDE0YXB6Ry1wSzlPc1lmZkswcm15cllGUUhPQ1VyeDZHZXlOcVk1ZENrcmhmcDNfVE5SaHdVM3Jzbg?oc=5"
+        },
+        {
+          "title": "美증시 덮친 S&P 데드크로스…흔들리는 산타랠리 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82NlE5X24wWXJHY3lxN0RlUGYtRkFjY1ZLTmZkYlZTU2J0dDg5VEJab3NrME05MHhSR2o4bTd2SENIdGdxMEZiSDl5M19xT3ZBQnc?oc=5"
+        },
         {
           "title": "[미국주식 장기투자] S&P 500 전수 스크리닝, 2031년에도 현금을 만들어낼 기업 TOP 10 - 네이버 프리미엄콘텐츠",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVi1jbUJ3OGVyRFB4SzBXZW40OVlhcmNGS0Qwc0pYQjlYZzMwT0U0bHFXNHVISWFlbFF2MnhUcnIxWkVEanBEeTMyMTJreS1WREtKaFhVR3R3ZUVGNTFSeXNXUkQzUXEydjZCN3NFUl9hRG5hUDQ4WlY4VC0ySnpEWDdxUnBfdXNyRzlHU3FqUUp0Zw?oc=5"
-        },
-        {
-          "title": "오늘 모더나 주가가 반등하는 이유 - Investing.com 한국어",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAycXFlVEpuV1lwUllvUFoxNk9QVkpWV2Mwa2ZaRVh1TWh4WUpvOU8yNFppaFc1VWpFbjJPV3Jqa1VRaEZvSjJDZ0lDMS1QN1dralZsdVRGRzNXNVNaVXhEb2s3OTVqOS1ONkpLZ1JRbkF3OEdneVhv?oc=5"
-        },
-        {
-          "title": "뉴욕증시, 국채금리 상승 속 혼조 출발 - KB Think",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zdGNpRm1wLU53LXVZeGZDRlpRR3JWQUhXam9aZDBqXy1vSHQ5QV9jZm9reXNMTkYxUEtFenFpVXJwTEtPZkIwdDRZbWh6TDdSd2d3ZUtNdUp3aEt3cDdCSlVnNzFhTzAzNFZ4VzJ3cHJDZw?oc=5"
         }
       ]
     },
@@ -292,32 +292,32 @@
       "group": "주요지수",
       "name": "다우존스",
       "ticker": "^DJI",
-      "price": 50347.05,
+      "price": 50455.94,
       "prev_close": 50481.92,
-      "change": -134.87,
-      "pct_change": -0.27,
-      "volume": 178257822,
-      "momentum_20d": -0.94,
-      "momentum_5d": 1.1,
+      "change": -25.98,
+      "pct_change": -0.05,
+      "volume": 328953370,
+      "momentum_20d": -0.72,
+      "momentum_5d": 1.32,
       "obv_signal": "매수세 약",
       "flow": "중립",
       "flow_basis": "가격 모멘텀(후행지표)",
       "investor_flow": null,
       "cycle": "-",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWf2aaKH2EwWdATttov, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCXqkRSuCASbXicjNTm, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
+        {
+          "title": "배당주로 월중·월말 현금흐름 잡는다···TIGER 미국배당다우존스 시리즈 주목 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sTDFQbjB4aDA0QXQxb3prUjR4M21UUk5MTGQ2TF96MG95VmdNcE1ldWg2dHVUaWVPTXdQRmVmaWoybFhIX2VUc3g1QmkycUxKbEE?oc=5"
+        },
+        {
+          "title": "미국증시 다우지수 '약보합'...CSCO '활짝', 빅테크주 '하락' - 초이스경제",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01WmdNaTBYbUdqek4yVmRITmNnZk9IalpPOGg1dG1IaGNXR0FtU2hHU1dIdHo4QmlfT3lzY01pY0J1SFBkRmdSNmdqa3hTenU3MHQ4T3h0WHJFemh5b1NUOEhsSGFGLTB2UndJOHhqWVVzQVXSAXNBVV95cUxNNVpnTWkwWG1HanpOMlZkSE5jZ2ZPSGpaTzhoNXRtSGhjV0dBbVNoR1NXSHR6OEJpX095c2NNaWNCdUhQZEZnUjZnamt4U3p1NzB0OE94dFhyRXpoeW9TVDhIbEhhRi0wdlJ3STh4allVc0FV?oc=5"
+        },
         {
           "title": "뉴욕증시, 국채금리 상승 속 혼조 출발 - KB Think",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zdGNpRm1wLU53LXVZeGZDRlpRR3JWQUhXam9aZDBqXy1vSHQ5QV9jZm9reXNMTkYxUEtFenFpVXJwTEtPZkIwdDRZbWh6TDdSd2d3ZUtNdUp3aEt3cDdCSlVnNzFhTzAzNFZ4VzJ3cHJDZw?oc=5"
-        },
-        {
-          "title": "[한입시황] 성탄을 맞아 증시에도 찾아온 산타 - 머니네버슬립",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1laXMwSmlxcEEzQ2IxTGktcXhnRlZtMlRtc1FZVFJIWmctVVpmOG50a0hQYlQtV1RVRVJNdnBCRHZDMjc2WHpDUHJBOVprS2s4anNXWmU2X3lUU2RpMGtnWjR4ZnF4VGxDUkRxQkI3SUJ3dDTSAXdBVV95cUxNUlc0VlJqSEJMUjdGXy1fSmFJRG1SSjQzNlBQYW5qOVM5eGl4NVk4MldPWkZhT2pob0FHa2FkWmw5OGIzZHF1eDNSZlB1NEVUb3pfcHNSeUl5LW5HNG4yTXlzczRNYVVsSnJRLURLZGhPYk5tQ3NIcw?oc=5"
-        },
-        {
-          "title": "뉴욕증시, 반도체 수출통제법 통과에 혼조 출발...다우존스 17.41p↑ - 조세금융신문",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yVG5rRHZWUk1oUDVUcERNV01GQ1lNaVNzSm9Pald6ZGFKZ1F4aHJsTUVrZkxOVlFTZmZQVmNwUFgtWDV4T0JrcDRMdEJycmlub0h1RWJtdm5GcmNTWklOREZ4WQ?oc=5"
         }
       ]
     }
@@ -327,13 +327,13 @@
       "group": "한국 섹터",
       "name": "반도체 (KODEX 반도체)",
       "ticker": "091160.KS",
-      "price": 87950.0,
-      "prev_close": 86800.0,
-      "change": 1150.0,
-      "pct_change": 1.32,
-      "volume": 1358357,
-      "momentum_20d": -5.44,
-      "momentum_5d": -7.23,
+      "price": 86335.0,
+      "prev_close": 87950.0,
+      "change": -1615.0,
+      "pct_change": -1.84,
+      "volume": 520760,
+      "momentum_20d": -8.39,
+      "momentum_5d": -3.33,
       "obv_signal": "매도세 강",
       "flow": "자금 유입",
       "flow_basis": "외국인 수급(선행지표)",
@@ -401,19 +401,19 @@
       },
       "cycle": "차기 싸이클 가능성",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWfvhPh16zzYMck5Sgu, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCYjMUW4DgsomACyqdi, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
           "title": "삼성전자·SK하이닉스 주가 전망…코스피 배당락에 미국 쿠바 공습·반도체 규제 변수 - 톱스타뉴스",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JMUJOSTlPek01VzRBMVlELXdJY2UyeVpSX2R1SjJqVkhUaXVoX0RIYUUxTExNbE1uQzduYVZpWEdDUVFvb1ZMUGNZSjRpR3drT2o3b1RKMnNtLVNGZlV0RnBiakxKT1pFeklOUXFfQ1BwQQ?oc=5"
         },
         {
-          "title": "반도체 우려에 美주가지수 선물·아시아 주가 전반적 약세 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CekgwRXpnbFFGREt1QndicnJRTEJpLUVYM2RLdUR6MnlWcGlNYklQa3pJVkh6QjRHVF9FbTRONHV4ZTZqM0JUdm5acVAtZFZ6VzhJcXlRMFZtTlnSAWBBVV95cUxOT0FRc1dqOVdqTFJ5aFhBS1NhVXBkbmJTcmw3QnNiT0hZdUpoOWZNUWFCcUphT1BaVnNEZlIybTNZWk13YldJWEpkNEtldzhaY05RYXdycWhDTmdPUUdveDk?oc=5"
+          "title": "마이크론, 연말 주가 흐름에 촉각…메모리 반도체 경쟁과 AI 투자 부담 부각 - 제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4R1Nab3hqUXVOdkRvQ0JpZ1djSUxVbWp1anBibHc0dDJNTUh5bUJJNC1QRG8wMm1GdnNyNjFCMGlBQTZ5WmJwRFdwY015SnlKTElkU0VvMjRWMUhYNFlBT2ZiUDF4aFE?oc=5"
         },
         {
-          "title": "[김대호 진단] 뉴욕증시 메모리 주가 돌연 급락... XCMT 중국 반도체 충격? - 글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX05tMFlIaG45em0wMjBtV1J5YzljUFEzU3MyT1BzdEh0ZWdFSUowWVJDVjRTR3lpRUI0OEZaTUE5S3JaUHFubDZsdUNMcVNFSU9xMi1CRlBtNmViV0I2OTlldFA3Ym5hTkRNU3NfZnNVR21ndmllVnlBeTN6eWZnVTlxS2w?oc=5"
+          "title": "올해 마지막 거래일 반도체 약세…프리마켓서 삼전닉스 2%대 하락 [마켓시그널] - 서울경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxVDJWSURmc0M0VHpCRGtyR3JfcXBBbGFNQmk2RWRyVklXY2dxcHBOdTJrbkJMMnc1QTd4bXVrT3AyWXRFSTNpSTRuTkZKSFlWZlHSAVNBVV95cUxPMmJ1Y0tpWjdmcTRYdFU4Qy1hbmFQd3ItZ3BpMmdCb3Z6ZWtkZXhPbldmLTJkMHZ4VXZ4MFU5WGFURnd6WnVKOTNWSWRVUlZUWXJQWQ?oc=5"
         }
       ],
       "sector_wide_weekly": {
@@ -435,14 +435,14 @@
       "group": "한국 섹터",
       "name": "2차전지 (TIGER 2차전지테마)",
       "ticker": "305540.KS",
-      "price": 16680.0,
-      "prev_close": 15765.0,
-      "change": 915.0,
-      "pct_change": 5.8,
-      "volume": 238127,
-      "momentum_20d": 5.97,
-      "momentum_5d": 2.17,
-      "obv_signal": "매수세 약",
+      "price": 17125.0,
+      "prev_close": 16680.0,
+      "change": 445.0,
+      "pct_change": 2.67,
+      "volume": 410144,
+      "momentum_20d": 8.01,
+      "momentum_5d": 7.2,
+      "obv_signal": "매수세 강",
       "flow": "중립",
       "flow_basis": "외국인 수급(선행지표)",
       "investor_flow": {
@@ -509,19 +509,19 @@
       },
       "cycle": "관찰 대상",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWgJkT1Xv3gKTWFwjCU, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCZ8RJmJd1VSocqaGsH, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
           "title": "2차전지 주가 하락 막을 수 없다..? 삼성SDI 투자 전략 받아 가세요 Kick - Fathom Journal",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iZmZFVXZxVUFkZWFoSkgzZWF0Z3k4VDhtWXZnVnNsa0dKZmgxd1JwQlRROXQyZnpWR1BTdUVMQVA3MEJDeUFGTUM2Y3BTV0dwb1dnaUJjdUp5MEg2?oc=5"
         },
         {
-          "title": "삼성SDI 주가 장중 7%대 올라, 중국 '배터리 생산능력 조절' 기대감에 2차전지주 강세 - 비즈니스포스트",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55OWJ3a1h4Ql83eFRUYzlkS054NFZaTllYeHRNTDZjSkJkeEdxR0ZUS0ZGVzNSVFRqR3FnTjEzVHN0ZDFRek8tbXNBbDI5YmxjWjZxU2VmNEJtLWRSS0VvNy1SdnJFc2JGM2dvaXc3WDVGcHc?oc=5"
-        },
-        {
           "title": "골치아픈 2차 전지주 어떻게 될까? - 브런치",
           "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzMGZoVXJ0Ymw0R1hZNFdaeC04YXh4SnFzUDQxeGhxNDNHS0xZVkdMOTVtdXdfQ0l3TlFmUWtOSlBEUlBPRjV4WXBmOA?oc=5"
+        },
+        {
+          "title": "[2026 증시 결산⑦] 반등 힘겨운 이차전지주···ESS 수혜·수익성 따라 주가 차별화 - 시사저널e",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3R0l4Y3lBcVBwYmNrSHZRa2NTd2dxZlE0WkthekxTNTdkUkYyZlBrdEhuNUlwR0swcE93T0NPa0QwaTF0TllsT2tFLXEzeDFVblJaNGRkZVRoaXhFbkNjSjJKUjQzWm9jWVJ0ZGJWMzc4d9IBdkFVX3lxTFBLR05NdUNybGdHNGRYVUNxbnViTnh6ZGEtbGgtcjlJZDVlWldoOU9nZERQT1JEaG94dGN0VW5NeXhPam03Mnk3NlpnVnRub0NZOUZvMXpscVNPMHA5SzhYLWJ0Wk1ULXhQWFM1WHRONWwwOXdFdGc?oc=5"
         }
       ],
       "sector_wide_weekly": {
@@ -543,13 +543,13 @@
       "group": "한국 섹터",
       "name": "바이오 (KODEX 헬스케어)",
       "ticker": "266420.KS",
-      "price": 16485.0,
-      "prev_close": 15900.0,
-      "change": 585.0,
-      "pct_change": 3.68,
-      "volume": 29877,
-      "momentum_20d": 2.01,
-      "momentum_5d": 5.07,
+      "price": 16900.0,
+      "prev_close": 16485.0,
+      "change": 415.0,
+      "pct_change": 2.52,
+      "volume": 43129,
+      "momentum_20d": 6.12,
+      "momentum_5d": 6.56,
       "obv_signal": "매수세 강",
       "flow": "중립",
       "flow_basis": "외국인 수급(선행지표)",
@@ -617,19 +617,19 @@
       },
       "cycle": "-",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWggrjCp7HXd3W5vAZ7, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCZVMtRqu8S9ND5y3mx, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
-          "title": "(2026 바이오헬스 결산)주가 급락·파업·임상 실패…바람 잘 날 없었다 - 뉴스토마토",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xdHZkYWxnX0hPMjNIN3NCa3hTODlKYlpZV3pzZEJqS2RINlUxMDh1bzVPWUZkVG5pcEpyWkRwZ1NnQWNfb18zWGNTTkdjMlljb1Y3QV9OdjlJSm51SXpIbg?oc=5"
+          "title": "체면 구긴 제약바이오 시총 탑5…올해 유일한 승자는 셀트리온 - KB Think",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UeFN1VHZGSk4xWUhiMW9vTVdvSlRnX1F4ZmFqa0NteEo4X2N0R3hHRk9sWXNCWlBkSVRTUUl1bWxMUnliVUhPYWhFV2NoekNFemxsVzdPUW04eVY3X21xRlJDY2VDc1NpOExoSEU3UGFIZw?oc=5"
         },
         {
-          "title": "고점 찍고 크게 밀린 뒤 다시 반등한 오리엔트바이오 - 히트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lLTZzdDY0dWwtZzV6R1VCeGxUdHVDV2xTRHdtWFRqQldLMHVvM1JqOHIxSWd0Uk94OGsybWZoYkU0TnVwdHJFSk9JWFJ3UDBuNjM5Z1pDQXZxODRHTWdqaG11Z3o0R1BVbzRn?oc=5"
+          "title": "[모닝 리포트] \"바이오포트, 영업익 늘어도 주가 35%↓…스낵·화장품서 매출 기대\" - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3NWFGR013cW1MaUNhRnJodUI0WTIxS1R2ZWNCWHJ6V3VHS2lHTW5hbWl3RndjV3VrbWZHcnM1Ymx6RXFuNElhLW94UEFmNzB5aTBBaTNMUlhYaFYw?oc=5"
         },
         {
-          "title": "[주가] 12월 29일 주요 제약·바이오·기기 5% 변동 현황 - 36곳 증가 - 메디파나뉴스",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsNGZnS1VzV0pSZVhBWk5kMTl1bHJZUHg3QWhwQ2tIVEhibjdKN3doVm95ZEJnZEw5OVdMdEl1eEE0LU9va1MyQ0tLb2xUMThPOHZHSlVhNkY3SjV4X1R6XzNlaklGd1Z1SE9j?oc=5"
+          "title": "현대바이오 주가 하락 중 - 아시아뉴스통신",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LYWhZMTR3YzItYjg1WnkwSjY5WjdVQ1RmSnVTVW9OTlR5V0N6TThPYUhjLURSQ25XSGpDQkhPYmthZFR3VkozLW5vbUw0clVHVXNuZzZXU1liLUJB?oc=5"
         }
       ],
       "sector_wide_weekly": {
@@ -651,13 +651,13 @@
       "group": "한국 섹터",
       "name": "은행 (KODEX 은행)",
       "ticker": "091170.KS",
-      "price": 13970.0,
-      "prev_close": 13855.0,
-      "change": 115.0,
-      "pct_change": 0.83,
-      "volume": 236447,
-      "momentum_20d": -1.27,
-      "momentum_5d": 3.21,
+      "price": 13890.0,
+      "prev_close": 13970.0,
+      "change": -80.0,
+      "pct_change": -0.57,
+      "volume": 146962,
+      "momentum_20d": -3.61,
+      "momentum_5d": 2.62,
       "obv_signal": "매수세 강",
       "flow": "중립",
       "flow_basis": "외국인 수급(선행지표)",
@@ -725,19 +725,19 @@
       },
       "cycle": "-",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWh4ykCKv5yiTZoYfqK, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCZrmVqph9MrcZmdLJf, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
-          "title": "“은행 예금 넣느니 주식 삽니다”...배당 한국의 2배, 대만에선 ‘상식’ [2027 신년기획] - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uMDMzTUJwQUIxWjZBQk13aGRDSmFGRVQtMDlXazlmR1dHZWY1X19hZm5IS3J1NXFyeVhyLWoycUdnZzBIZHBiOFdVRzhNQTlJa1E?oc=5"
+          "title": "기업은행 주가 하락 중 - 아시아뉴스통신",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MS2R5X3NKMzlnTnBTU1JDR3dQRmVYSGpJaGR5cEoybjkxNld3eXZVM3BZWTcwVk5VWE91MFZXbl9FZmRHV1hudVdFR1lnUzZUcjVuQ3VCYlVDSDNr?oc=5"
         },
         {
           "title": "부산·경남은행 통합 논의에도 BNK금융 주가 ‘횡보’ - 부산일보",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsVktzNmJMNVBfYkR3ZVppMm13UnNPLTJvZ1JSRmxvbU43ZmJNOE9ROFMzcmliSkRnZHJxcXVXbzRKZE5mUXU0Vk1fNmFCMnNqV3daMTB3OV9tenJfR2FKQ3FISDNUdXlLNDdHMEdpMl90Yk5KSkxMNw?oc=5"
         },
         {
-          "title": "[GAM]中 A주 '알짜 저평가 고배당주'① 배당은 꼬박꼬박, 주가는 반토막 - 뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTMjRvVkJyX21kMW0tb2FCTzVob2tVVWt4XzZXQmpJSXlPdThjbGE2WHRBMlRiQ195cmM1U2dUYmNaMXd1WXRnX2M3TDluc19UX2lBblZQbjNRMzJq?oc=5"
+          "title": "“은행 예금 넣느니 주식 삽니다”...배당 한국의 2배, 대만에선 ‘상식’ [2027 신년기획] - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uMDMzTUJwQUIxWjZBQk13aGRDSmFGRVQtMDlXazlmR1dHZWY1X19hZm5IS3J1NXFyeVhyLWoycUdnZzBIZHBiOFdVRzhNQTlJa1E?oc=5"
         }
       ],
       "sector_wide_weekly": {
@@ -759,13 +759,13 @@
       "group": "한국 섹터",
       "name": "조선 (TIGER 조선TOP10)",
       "ticker": "494670.KS",
-      "price": 15635.0,
-      "prev_close": 15030.0,
-      "change": 605.0,
-      "pct_change": 4.03,
-      "volume": 213247,
-      "momentum_20d": 11.0,
-      "momentum_5d": 2.19,
+      "price": 15690.0,
+      "prev_close": 15635.0,
+      "change": 55.0,
+      "pct_change": 0.35,
+      "volume": 266469,
+      "momentum_20d": 8.92,
+      "momentum_5d": 1.78,
       "obv_signal": "매수세 강",
       "flow": "중립",
       "flow_basis": "외국인 수급(선행지표)",
@@ -833,19 +833,19 @@
       },
       "cycle": "-",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWhTKuzLzzarkXHmX4F, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCaEQzNBXQzEyhz18fp, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
-          "title": "HD현대중공업: 이익은 늘었는데 PER은 12배, 잠수함·한미 조선 협력 기대까지 더해지는 중 - 데일리바이트",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8ydGhEenpyV0ZPaDZEYkozdzJHdXdtMTNZTk1aeFFNdDNreG81WFFUV0VzczVkbEUtUFRsczhEbF9aWXNyVmNmNW1obHh0S0N1SHhGNDNTOGxpNklCY0pJTXhZdUNkSGJnVllZYUFPSjVjcWNPVXJvUXlpQQ?oc=5"
+          "title": "호실적에도 주가 쉰 조선 3사···상선 수주 질주한 삼성중공업 - 뉴스프리존",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lU1lPc1RVdFRDNzBDU1hRU2JvdDdQeGhRRlRJUzRUTGU0QVdnVXNZTGREaldGeURZTU5sZFRKOUptZ1ZtYkRueXYzUUhKdnIwM3ZUUVBpdnF3SGtid1hPeGxFZkgwbjM3N05lX1g0REdWYzTSAXdBVV95cUxNTkdCb2dtdmNMMTJvdEhBZnNXS2o4YU5jODhoYnpORzI2aVVUUm1mbTJ4M2FaNkxkdkFfWUtxYTF3V25BWkRUTW9nM1V2eTVKWmxzRFpaTVcxZXl1VFhlS2lsUkVnd3VXUE5tYmtDOHNQMGozUFlMRQ?oc=5"
         },
         {
-          "title": "전세계서 대박 터져도 '꼴찌'…주가 추락한 K조선 '깜짝 전망' [종목+] - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zLXhfYUR6QlVOb2pnNnA3a2QxQlhDbDAtdzJaNE5kWWVZUnBpcC1FcS1jT2lNQkV1dGZDNzNjY3JqdHcxTktONEEwZW10NTRxakJBc0dOeElpZw?oc=5"
+          "title": "중국에 밀리고 주가는 32% 폭락했는데…K조선, 증권가가 주목한 ‘8조7000억원’ - 데일리25",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Uak5rX2pLck9JT3RXblc3UzBQbTJYU3hYTkN4eVVsMTlzN1pWNDV5WTd0bE9KTGtVU1gxNzJWem5FMjJDZ29BNGZwbG9IUW01X3hKd2twTTVlaXE3R1UxMmRrVl9PSDgwYno2Tg?oc=5"
         },
         {
-          "title": "[코스피 현미경 분석] 삼성중공업, 美 부유식 데이터센터 수주로 주가 다시 뛸까 - 데일리인베스트",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JZHp2MVJmenhuZjZ0MWVVRlllV0hzd2lTOXNRT2lXOTBzWjlKbUJvb1BHQTUyazBGQ1dCQTFJdFlfbEN6V0RtcHg1dlpHUmd0S2NwMWRfVUg2VEs3SzJ3NFhoVDZnWVJuaVo00gFvQVVfeXFMT2JYUFV3MFZVUzN4V2xMZFdsMkY2V2lRdm5iUklHTHBOX2VCTmRhYVlFYWFSUVF6OUlFTGJmd2g4RzN3QzEzR0FlZ3VBZHNaVFV0N3FtU0FXV3BHVmhuaEh1WEYyZlM5N2hVRUdWeUp3?oc=5"
+          "title": "디지틀조선일보 김형모 이사, 소유 주식 수량 3000주 보고…소유 지분율 0.01% - 디지털투데이",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80MGJlbzRQSW83d2JUX1JYdExseUlERncxXzFCOVRhR0FEWnZvNnZCYUdCbU5TQVp5QUFuTEtlakZvNDc5UVk1dFJVeUpzNXZjZS00d2hZaTNlLWZXWl9KVjNXbFpEV1htVmM1NDVrUnVyOFlST3NIb0hOYw?oc=5"
         }
       ],
       "sector_wide_weekly": {
@@ -867,14 +867,14 @@
       "group": "한국 섹터",
       "name": "방산 (TIGER K방산&우주)",
       "ticker": "463250.KS",
-      "price": 26245.0,
-      "prev_close": 24450.0,
-      "change": 1795.0,
-      "pct_change": 7.34,
-      "volume": 285797,
-      "momentum_20d": 13.61,
-      "momentum_5d": 10.44,
-      "obv_signal": "매수세 강",
+      "price": 25940.0,
+      "prev_close": 26245.0,
+      "change": -305.0,
+      "pct_change": -1.16,
+      "volume": 211666,
+      "momentum_20d": 9.52,
+      "momentum_5d": 6.07,
+      "obv_signal": "매수세 약",
       "flow": "중립",
       "flow_basis": "외국인 수급(선행지표)",
       "investor_flow": {
@@ -941,15 +941,15 @@
       },
       "cycle": "관찰 대상",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWhq4sEuh8KaqGrYxne, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCaccj3ha5ZTiMsrSKm, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
-        {
-          "title": "이달만 2.5조, 수주 훈풍에 방산ETF '훨훨' - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5acmhvVks4N0YzbVpGMUNEN2lNOXJyaGx3RW1HQzNSWDcxSTVEcDNiUXd1VWVrbWJvSlZkbnBsd0RZVXR4RUwwRWFlWDlJcDN5NXc?oc=5"
-        },
         {
           "title": "풍산, 방산·구리 호재에도 주가 '반토막'…\"반등 열쇠는 실적 회복\" - 글로벌이코노믹",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQci1SUlNqNjlhWGtSbTVnYjhJd21MZEtDVlpmaEVfT2g3ZnN6U3dzRDMxZVNIQTRETG1fd0RhWU5hTzRhVktqV0tzNk8zdGhLMW1GRERHT0NUSnpvVG5fVXZHNDN5Vk5Ja2hOQjNpTmlKZzFudHBkcU13cGxwRHZuMVVLOA?oc=5"
+        },
+        {
+          "title": "이달만 2.5조, 수주 훈풍에 방산ETF '훨훨' - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5acmhvVks4N0YzbVpGMUNEN2lNOXJyaGx3RW1HQzNSWDcxSTVEcDNiUXd1VWVrbWJvSlZkbnBsd0RZVXR4RUwwRWFlWDlJcDN5NXc?oc=5"
         },
         {
           "title": "[美특징주]방산株, 美 쿠바 공습에도 주가 혼조 - 이데일리",
@@ -975,14 +975,14 @@
       "group": "한국 섹터",
       "name": "전력 (KODEX AI전력핵심설비)",
       "ticker": "487240.KS",
-      "price": 28795.0,
-      "prev_close": 27200.0,
-      "change": 1595.0,
-      "pct_change": 5.86,
-      "volume": 1696424,
-      "momentum_20d": 21.14,
-      "momentum_5d": 2.82,
-      "obv_signal": "매수세 약",
+      "price": 28275.0,
+      "prev_close": 28795.0,
+      "change": -520.0,
+      "pct_change": -1.81,
+      "volume": 949305,
+      "momentum_20d": 13.44,
+      "momentum_5d": 3.51,
+      "obv_signal": "매수세 강",
       "flow": "중립",
       "flow_basis": "외국인 수급(선행지표)",
       "investor_flow": {
@@ -1049,19 +1049,19 @@
       },
       "cycle": "관찰 대상",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWiCJJz1ZZKRLxcTq3L, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCayPPFykPKiAisCJJt, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
-          "title": "한국전력 주가 50원 상승 후 장마감 - 아시아뉴스통신",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxM0RzUzRNaEI1eHM0V3JuQmtuVnZCd1lZeW5IRTdHcEgtRU4zbld2ZURCWW94VmFQbHlZaHVIMEFXdm40bzZEV2RodlVJS0Y0b2R1aEdGZkJnMTktaTJOU2xzcGFyX2VUZVM0c29FUUhGWkVP?oc=5"
-        },
-        {
-          "title": "[금융트렌드] 올 2분기 최고가 찍고 내려온 LS 주가...12월 ‘반등’ 이유는 - 핸드메이커",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rOHFDdXFSVTBGbUl3VlJ4bDJTcWdhelZ3cXctdEo4bWprOUVPaTh6VFJDMl9jbGplQ3ZiR1VqTnRXWDdCYVhLMVB4SjNmRUhIbWVNendTU2R3eVVlYm5PNFNRUEY1OXfSAWtBVV95cUxNaHpTUVhXUmdpSEl4YUZZTFZUbEFraVN3aXJ4MTRFcGstNnNqSHota19haUYxUXptY3FVWUlwNDIzajBXZW5ZMW8zZUpaWC1EdXhIMmprX19ZNHdvQ3JIYi1wRTVHeFNMREdRVQ?oc=5"
+          "title": "한국전력 주가 하락 중 - 아시아뉴스통신",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xZ1h5b182bWNfMjRGaTFXRjV1MVlMSjlGSkJPZEhuWUtPbElCTEdJcS1kLThSOFBiVlo0dF9NeUNxZm1BTnYwMDJZa2JDTHhtMnlNNmdROUEyZWNN?oc=5"
         },
         {
           "title": "2026 국내증시 돌아보니…반도체·전력기기·전선 주가 웃었다 - 매일경제TV",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIa29MMl9VUmhFQ3NfRHVrMlM0MmtiVk00WjJjQkRic0ZCQ1NudExhTFJVZXlkV2NOemV2SXZDOEpNY1NHV1VIQkdjbmwtVm1hNVZPaGZGMlUtQWdZdlhQV21kam5ZaGpz?oc=5"
+        },
+        {
+          "title": "[장중수급포착] 한국전력, 외국인/기관 동시 순매수… 주가 +2.68% - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ETzNvaDJjUmtqUV9DdlN2TUFfZm0zTGtMb2pseHRxeGc4RE1VbWdZZHNaakZQaVIwZ3BNYlFvQmhkZzZqRjl3UHZZTWdRSkFxOV9fX3ExdFM5Yzdx?oc=5"
         }
       ],
       "sector_wide_weekly": {
@@ -1083,13 +1083,13 @@
       "group": "한국 섹터",
       "name": "자동차 (KODEX 자동차)",
       "ticker": "091180.KS",
-      "price": 26150.0,
-      "prev_close": 25845.0,
-      "change": 305.0,
-      "pct_change": 1.18,
-      "volume": 100990,
-      "momentum_20d": 16.17,
-      "momentum_5d": 2.91,
+      "price": 26185.0,
+      "prev_close": 26150.0,
+      "change": 35.0,
+      "pct_change": 0.13,
+      "volume": 86281,
+      "momentum_20d": 17.32,
+      "momentum_5d": 2.13,
       "obv_signal": "매수세 강",
       "flow": "중립",
       "flow_basis": "외국인 수급(선행지표)",
@@ -1157,19 +1157,19 @@
       },
       "cycle": "관찰 대상",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWibdWLHB1wZtb4eky5, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCbKGDwDmcw8X6VUeRA, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
+        {
+          "title": "中 자동차 공세에 휘청이는 닛산...'금융위기 이후 최악' - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GT0xSNW9mOGM4cDBac0szN1UyY0V3dGpyeHBuYUpDWXBjMzg2SEpyakZxZVlmc1J0ajl3Mk1jXzM3U1Q5bjk5LTRzbG1LSTA1V1M3WmQ5RXdEQQ?oc=5"
+        },
         {
           "title": "자동차보다 '로봇'에 더 민감한 현대차⋯달라진 '주가 공식' - 아이뉴스24",
           "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LLXBMLU5VWEtVVTJIMHhkWjJJU3pqZ09aTHZvWlg0Ul9wcmpPeExWdk5IM0RIYWN0aXdKTTd2TXd3dmo3LWNpNTFZSQ?oc=5"
         },
         {
           "title": "CATL 주가, 사상 최고가 경신하며 독주 - 다나와 자동차",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OTTdfUmgxZ0wxbExFYjNrdzJqZGg5U09xaVc0MGxSMlZlMnBUdk5kVEhqY3BLbmN1a3QwcnhFNVRjYWdqQ0lrS0Zic0FhbDlpUzJXQl9MT040RVpOdW9KVDNn?oc=5"
-        },
-        {
-          "title": "자동차 제조업체의 회계 문제가 심화되면서 도쿄에서 니덱 주가가 하락세 확대 - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUOENSb1dGY2Zwb2dHSTdVbHJFWHBIcU93QzR2MTlJRURHeFljMTNtMzBwSy1zY0s1dTdaOHJXREE0dlpEYVhBcTFDUXhOVWhsbkVxT2I5OEJmSFlxelB2MWMxYnktMW5XaktIVWI2NUJYamU5Q0pV?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKdjNlZDJHaTc1TG5pWDI0bWJjeUxoeHYtT2taOWxtenJpN1BXcndxcnQ1RzNvSHZnajJ2aVBBN2ljZjJHNUNtbGVOZTFMTk13bzBEenVvOEtLaE51WUE?oc=5"
         }
       ],
       "sector_wide_weekly": {
@@ -1191,13 +1191,13 @@
       "group": "한국 섹터",
       "name": "화학 (KODEX 에너지화학)",
       "ticker": "117460.KS",
-      "price": 11790.0,
-      "prev_close": 11265.0,
-      "change": 525.0,
-      "pct_change": 4.66,
-      "volume": 50064,
-      "momentum_20d": 11.38,
-      "momentum_5d": 5.41,
+      "price": 11970.0,
+      "prev_close": 11790.0,
+      "change": 180.0,
+      "pct_change": 1.53,
+      "volume": 19950,
+      "momentum_20d": 12.87,
+      "momentum_5d": 7.55,
       "obv_signal": "매수세 강",
       "flow": "중립",
       "flow_basis": "외국인 수급(선행지표)",
@@ -1265,19 +1265,19 @@
       },
       "cycle": "관찰 대상",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWiyvCqqLCWTrULMeaC, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCbhQyrjphu94cJZ8b9, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
-          "title": "[장중수급포착] LG화학, 기관 15일 연속 순매수행진... 주가 +1.31% - 뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mSnc2NGRZNVhZZ00yM2s3ZDY5bkhiaGZwd3pKZUQyRnp4dGFUSEdaZEx5RGN3eVkxeDNZcVJNbmtTMURNVTZMQ1BuZkRZWkFmQXBPMVVEWG91Q0RG?oc=5"
-        },
-        {
-          "title": "LG화학 주가 전망: 기술적 신호는 단기 상승을 뒷받침하는 꾸준한 매수세를 가리켜 - Traders Union",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaHVzVTJVZkprcnVaX1NRdzBGR2l5anU2YVhNdWQ0cTlGVG5NRHNqVUhtb2lyUk9EVUl5V0RvSmtwZW5OcnRTeFg3bmlEQjFjYjg2akVBeEpPRGdJN1owLXFzSktmUGZsZnVITG9FOUVhaFhnRnhYNUlPRkM4RWhmVVlkQzZKcm45WXc?oc=5"
+          "title": "[장중수급포착] LG화학, 기관 16일 연속 순매수행진... 주가 +4.83% - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KVHdXdkZvVUlRTTV3MXBCMFRhNC15bFFtYWprdlVjSlBrMnY4cjBBaGlKZFRxVUI2WGd5NU41c0hqZmo4T0JLWWtaOUl5alZMXzNrMnpfbm9qOF9m?oc=5"
         },
         {
           "title": "LG화학 주가 하락 중 - 아시아뉴스통신",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fSThxc2JnMzBhV2hCUjJaV1lnWFBWbERNTmQyZVpzd0UtWGRwbHBjSkN3OEM5TjRXX2l5NHJvT1dwVlF4eTZVY1B4cHZhNjVFWEUtR3l6ZWJRaGQxTVR4X1F2RlpzNk02NlBnZDBwaGR5cWJP?oc=5"
+        },
+        {
+          "title": "LG화학 주가 전망: 기술적 신호는 단기 상승을 뒷받침하는 꾸준한 매수세를 가리켜 - Traders Union",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaHVzVTJVZkprcnVaX1NRdzBGR2l5anU2YVhNdWQ0cTlGVG5NRHNqVUhtb2lyUk9EVUl5V0RvSmtwZW5OcnRTeFg3bmlEQjFjYjg2akVBeEpPRGdJN1owLXFzSktmUGZsZnVITG9FOUVhaFhnRnhYNUlPRkM4RWhmVVlkQzZKcm45WXc?oc=5"
         }
       ],
       "sector_wide_weekly": {
@@ -1299,13 +1299,13 @@
       "group": "한국 섹터",
       "name": "건설 (KODEX 건설)",
       "ticker": "117700.KS",
-      "price": 6345.0,
-      "prev_close": 6110.0,
-      "change": 235.0,
-      "pct_change": 3.85,
-      "volume": 1061046,
-      "momentum_20d": 14.74,
-      "momentum_5d": 3.25,
+      "price": 6160.0,
+      "prev_close": 6345.0,
+      "change": -185.0,
+      "pct_change": -2.92,
+      "volume": 790519,
+      "momentum_20d": 10.89,
+      "momentum_5d": 0.98,
       "obv_signal": "매수세 강",
       "flow": "중립",
       "flow_basis": "외국인 수급(선행지표)",
@@ -1373,19 +1373,19 @@
       },
       "cycle": "관찰 대상",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWjR2ZU3ApTm8mcsV5v, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCc3umbQNj4oAmnBzNF, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
-          "title": "[대우건설 주가전망] 장중에 벌어진 일 보고 숨이 턱 막혔습니다!! 10,930원까지 내리꽂힌 이유 Dakota Johnson - Fathom Journal",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mODgySWhaN01oazd3TjF3UG9HYjJrbXMzT1hIRVZwY2tpVFFmQzIwSWNtREQya2IzMGljbER6c2hZVUJRQVRQQnBUNVRNV2ItLXF0VmxhVGVTSUpL?oc=5"
+          "title": "[장중수급포착] 금호건설, 외국인/기관 동시 순매수… 주가 +1.53% - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KcV9wUGswZjZOWXdkYlhCZHhNOWtvQUdGWGpMRk1qVjJXcUpkb0h2VGtsZW1GLVF3SzhvLUpZY1N1SElTam9Eb1JRazNiOEVMdGRFNm5Qd0UxaHJL?oc=5"
         },
         {
-          "title": "이자도 풋옵션도 없는 현대건설 CB 투자자 '난감'…원전 기대 식고 주가 급락 - 인베스트조선",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaVJ1VHI4cFFwdENkUHlSTVpiVVJJSUc0RWtzc2Y1OFdYdHpGVlpPdHpMcWNUX1hQaVJlaGJ5czkyLVJYU2d2MWR1VDF1VWlTVDQ4MTJUaXctQVpaZzlhRU4yV0w4dWExWlNZeTRrZXM1cjIyMTlXcVk3b1FjbzZTcExIaw?oc=5"
+          "title": "현대건설 주가 하락 중 - 아시아뉴스통신",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9keEphaGN6eDZOVDlwNlZoMGU2YWxueUMtRTM1cVdKUWtiOFRDSnlFN2Z0NjJraTF5U00wUDRVQkJMZ2ZmMUFHYUNQa1dBZnN0QXNnRk1IdEZvSVI3?oc=5"
         },
         {
-          "title": "성탄절 '디에이치 반포124' 공개한 현대건설, 내년 주가는? - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mLURyS1lmbVROMW0teXY3NjJyYVhuWUYwZ0ZKMzlRMFI4dW0xZ2FhTkwwM3FLam1zNzVVS25DbTJ4bkZwMG9IZXFxWktodDB2bzJKQWRrQVZTZw?oc=5"
+          "title": "[美특징주]주택건설株, 美 주택가격 상승세 둔화에 주가 동반 약세 - 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSFA5dk5hZ0tUMmdPRGs5UURGWTRYZ2hBeW1QWnhoX2dUV1ptVm4weVB1UlpVZzZ3a1pLM1liaHE0TF9MMFUwYU1BSE1CLWJ6c3B4cnpyUHNobFh6dUhqRlNFdzIwQUhrTkY1SDV2YUNyWGZ2VFFXYnhNcUdweGlSbg?oc=5"
         }
       ],
       "sector_wide_weekly": {
@@ -1407,13 +1407,13 @@
       "group": "한국 섹터",
       "name": "철강 (KODEX 철강)",
       "ticker": "117680.KS",
-      "price": 11440.0,
-      "prev_close": 11185.0,
-      "change": 255.0,
-      "pct_change": 2.28,
-      "volume": 21409,
-      "momentum_20d": 14.8,
-      "momentum_5d": 4.38,
+      "price": 11640.0,
+      "prev_close": 11440.0,
+      "change": 200.0,
+      "pct_change": 1.75,
+      "volume": 19860,
+      "momentum_20d": 17.28,
+      "momentum_5d": 4.96,
       "obv_signal": "매수세 강",
       "flow": "중립",
       "flow_basis": "외국인 수급(선행지표)",
@@ -1481,7 +1481,7 @@
       },
       "cycle": "-",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWjqXhqvBCxrdzQy98W, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCcRJ9CvkGBKcn2oPKG, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
           "title": "[장중수급포착] 삼현철강, 외국인 7일 연속 순매수행진... 주가 +1.13% - 뉴스핌",
@@ -1515,13 +1515,13 @@
       "group": "한국 섹터",
       "name": "미디어·엔터 (TIGER 미디어컨텐츠)",
       "ticker": "228810.KS",
-      "price": 3400.0,
-      "prev_close": 3355.0,
-      "change": 45.0,
-      "pct_change": 1.34,
-      "volume": 108385,
-      "momentum_20d": -8.11,
-      "momentum_5d": 1.04,
+      "price": 3580.0,
+      "prev_close": 3400.0,
+      "change": 180.0,
+      "pct_change": 5.29,
+      "volume": 714331,
+      "momentum_20d": 1.85,
+      "momentum_5d": 4.68,
       "obv_signal": "매수세 강",
       "flow": "중립",
       "flow_basis": "외국인 수급(선행지표)",
@@ -1587,14 +1587,10 @@
         "foreign_trend": "순매수 우위",
         "trend_summary": "개인 최근 5거래일 순매도 우위 · 기관 최근 5거래일 순매수 우위 · 외국인 최근 5거래일 순매수 우위 (2일 연속, 평소 대비 강도 0.06)"
       },
-      "cycle": "-",
+      "cycle": "관찰 대상",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWkF25XyTnvxDaLGefR, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCcnSdYCggnrCjVXWNK, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
-        {
-          "title": "[테마시황] 엔터·미디어 섹터, 과도한 낙폭 분석 속 반등 시도…음원 성장성·광고 회복 주목 - 인포스탁데일리",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YZWRnbmp5OE9qemRfWjNWTjBvdnZ6TUl2QjVHbk5LcGg1VVd3RjdFcnl4V0tfWGFnU2o5YVh3SFJaamI2N05iWUx3Y1dabE5md0xVQzlOVFdKYmdVMDZPdnEwRlBzc1V1V2dOMGoweFF5QmRNaVE?oc=5"
-        },
         {
           "title": "한중 FTA 2단계 협상 타결에 미디어·엔터주 '들썩'…스튜디오드래곤 '上' - 한국경제",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FVXR4dWFUN1hiaUhXandQWi03Sl9aUWduSHBhS0p0LUFBUDVZd00wV21tMTlyem9fazl3TlhFRERpTFZ1V29BYnFzTjZOM2UtQ3EwcnliSlhUdw?oc=5"
@@ -1602,6 +1598,10 @@
         {
           "title": "[특징주] 한한령 해제 기대감에…엔터테인먼트·미디어주 급등 - Chosunbiz",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ2lGeWdBZkM0S204aVhtUGZLRk41US1HNkgxc0IyZzdwR041bmhjN1hxcnRjOXhsWm9kSlZRZVpFOGZFUlRGNXNVa3N6ci1mY2pMbS1LRWZ1MkE0bUFQZ29NUlByNHVyZ2tGemNjWktrOGxKcDhXM29pcnAxUTI5N09XOGxaX0FR0gGcAUFVX3lxTE8zZlREc21UVnExeC1qazdlaktsd2tjbTR2OENkYWlySVg3MUY2eFN5RThDU2RaZ0JweTNfamlLZmNqUkY2ZEpNTXRyZlFwQXQxakh1dUZSVlY2RGtaSDlLdDE0ODJySFFlbkkxQTh5R1ljVFhXLWI2VW1DWmxnUUNfb19IWFM3bW9JMS05LUVZc1lWQVdDX3NsR25ueQ?oc=5"
+        },
+        {
+          "title": "엔터테인먼트·미디어 | 한중 FTA 실질타결, 중국 공연 재개는 아직 미확정 - 네이버 프리미엄콘텐츠",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdWNTOUlCa09Lakl4aDJ3dmtaanlZRzVWNElJNUpaT3M5d01XUDc3ZmxKdHdId2dQVGlZbjY2T3RaeFNmMllXdVRLNG1JS0ZYblFjV3BSYlpUM2RaWmx1Z3Z5aHJsMUpEdmhycHJ2SGdMUVRURXlNa3JJN2E3WWxkWWQxU3NOQ2Rv?oc=5"
         }
       ],
       "sector_wide_weekly": {
@@ -1623,14 +1623,14 @@
       "group": "한국 섹터",
       "name": "화장품 (TIGER 화장품)",
       "ticker": "228790.KS",
-      "price": 3690.0,
-      "prev_close": 3625.0,
-      "change": 65.0,
-      "pct_change": 1.79,
-      "volume": 2763123,
-      "momentum_20d": -6.23,
-      "momentum_5d": -2.25,
-      "obv_signal": "매도세 강",
+      "price": 3740.0,
+      "prev_close": 3690.0,
+      "change": 50.0,
+      "pct_change": 1.36,
+      "volume": 1893573,
+      "momentum_20d": -5.08,
+      "momentum_5d": -0.66,
+      "obv_signal": "매도세 약",
       "flow": "중립",
       "flow_basis": "외국인 수급(선행지표)",
       "investor_flow": {
@@ -1697,19 +1697,19 @@
       },
       "cycle": "-",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWkfMoEvPTvdswtT8NK, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCd8LTT8Dp1gLhawZbL, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
-          "title": "[주가로 읽는 K-뷰티] 중견 브랜드주 약세...한국화장품·에이블씨엔씨 4% 이상 하락 - 뷰티경제",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vM2FYQi1JWEotOUlMZHhuUWJEVVRlcE5kWWczZWRLOUJwN1IyMEdnYlZPSkFMVUtFNEpWMTMwcmZDbzlmNE9tOUlPczRuMUFkWlVsMHNiV0d2WHI2OEVndU1laFlJME9zT1E?oc=5"
+          "title": "[모닝 리포트] \"바이오포트, 영업익 늘어도 주가 35%↓…스낵·화장품서 매출 기대\" - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3NWFGR013cW1MaUNhRnJodUI0WTIxS1R2ZWNCWHJ6V3VHS2lHTW5hbWl3RndjV3VrbWZHcnM1Ymx6RXFuNElhLW94UEFmNzB5aTBBaTNMUlhYaFYw?oc=5"
         },
         {
           "title": "[12월 4주 화장품 주가] 2027년 화장품 주가, 해외 매출·수익성이 주가 평가 기준 - 코스인코리아닷컴",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zV2M0aXpmRUYyZ0pvcGpzaDJTaktqTC1pR0pNNEtFWDMyUVEzeUNQMUpyRlNaOXE3VE95MFdjWE5KdzhKYmdHR1V5a0tvS0VIM3FFM3RCaXFIbVJoWmM4R1BVdw?oc=5"
         },
         {
-          "title": "‘피부염증’ 이정재가 직접 만든 화장품…주가 급등 무려 - 문화일보",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zWjBwNjVHYUdnXy04ZnJteG0zTUszbXNKdkNXMThRWFZOWV9KeTNXS2txZjVVZHV5d1Blazk2Zm00YUszZEhWQWhPZFV1eDFh?oc=5"
+          "title": "[주가로 읽는 K-뷰티] 중견 브랜드주 약세...한국화장품·에이블씨엔씨 4% 이상 하락 - 뷰티경제",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vM2FYQi1JWEotOUlMZHhuUWJEVVRlcE5kWWczZWRLOUJwN1IyMEdnYlZPSkFMVUtFNEpWMTMwcmZDbzlmNE9tOUlPczRuMUFkWlVsMHNiV0d2WHI2OEVndU1laFlJME9zT1E?oc=5"
         }
       ],
       "sector_wide_weekly": {
@@ -1731,13 +1731,13 @@
       "group": "한국 섹터",
       "name": "로봇 (KODEX 로봇액티브)",
       "ticker": "445290.KS",
-      "price": 30005.0,
-      "prev_close": 29685.0,
-      "change": 320.0,
-      "pct_change": 1.08,
-      "volume": 418087,
-      "momentum_20d": 6.55,
-      "momentum_5d": 0.79,
+      "price": 29920.0,
+      "prev_close": 30005.0,
+      "change": -85.0,
+      "pct_change": -0.28,
+      "volume": 353945,
+      "momentum_20d": 6.21,
+      "momentum_5d": 2.99,
       "obv_signal": "매수세 약",
       "flow": "중립",
       "flow_basis": "외국인 수급(선행지표)",
@@ -1805,19 +1805,19 @@
       },
       "cycle": "-",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWm6BJ1xyqeovXYRWZA, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCdUoWWtNbSvHK5Ak2R, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
+        {
+          "title": "'84%, 1년 후엔 54% 뛰었다'…1월마다 주가 폭등한 종목 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1MGM5R3lTbzRjVFp3alExZnZmQm5uTHA4Q21obkV6ZkwzZERTb3RvaTkxa2VyNzE0Y2E0LTUtTHgyZkNnMWNUeEpiZng3OEw4dGc3eTFWalJBQQ?oc=5"
+        },
         {
           "title": "자동차보다 '로봇'에 더 민감한 현대차⋯달라진 '주가 공식' - 아이뉴스24",
           "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LLXBMLU5VWEtVVTJIMHhkWjJJU3pqZ09aTHZvWlg0Ul9wcmpPeExWdk5IM0RIYWN0aXdKTTd2TXd3dmo3LWNpNTFZSQ?oc=5"
         },
         {
-          "title": "현대차, 로봇 꿈에 23% 뛴 주가...본업 성적표는 '기대의 60%' - 투데이e코노믹",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ydVQ2QlJXR2RXR0dvRnpkMFVjVng4YlQ2Y20ycjJEZ3BmSVdHLVdWTm13a2ZuYzdGWlhwN3RyNVB1YXZzem5GVzE3Z0Rod0VONHNQcm1ESGVxcWR3cUd2TldKb1RnY00?oc=5"
-        },
-        {
-          "title": "주간 로봇 기업 주가 동향(12/21 ~ 12/24) - 로봇신문",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zTEF3bndfSWprWXR3NmxlSzVsTVBDempXTHpjVjhtMnBTVGNURTlOSGdfUnhLSGcyNndUazFhQjhKYmEtSHNDbTZzVGliNU5TYU5hV0UzYlp1aVBoaGg0U3pzMGhBUFE3US1pLQ?oc=5"
+          "title": "대성하이텍 : 로봇 매출이 현재 주가를 설명할 수 있을까? - 네이버 프리미엄콘텐츠",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSTljZ21Rb3VlRTlyOWh1VWw3VUQ4QnNZdEROQ2RwWXpKQUtBV3B1TEg3N2ZLbEQwcE40ZDhrOThobEFXaFRXdXVkZXRGWk85NWxKd3ZINGQwQzRCTFhaZlVKYmNsb3hUWE82YXBaWGk0R1ZyY2UyeFFRdWpoOTQybW9nOA?oc=5"
         }
       ],
       "sector_wide_weekly": {
@@ -1841,21 +1841,25 @@
       "group": "미국 섹터",
       "name": "기술 (Technology, XLK)",
       "ticker": "XLK",
-      "price": 166.09,
+      "price": 166.3,
       "prev_close": 167.34,
-      "change": -1.25,
-      "pct_change": -0.75,
-      "volume": 3793003,
-      "momentum_20d": 2.78,
-      "momentum_5d": -1.48,
+      "change": -1.04,
+      "pct_change": -0.62,
+      "volume": 6443200,
+      "momentum_20d": 2.91,
+      "momentum_5d": -1.36,
       "obv_signal": "매도세 강",
       "flow": "자금 유입",
       "flow_basis": "가격 모멘텀(후행지표)",
       "investor_flow": null,
       "cycle": "-",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWypQ8Q9VN13tK8zwxs, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCrkdsR7qGbUn4rb5xS, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
+        {
+          "title": "하늘로 뻗어가는 휴니드 주가...차세대 軍 통신기술 R&D 2건 수주 덕 - 파이낸셜포스트",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhZUlXVzBmWkpzcjVsY3hwYzU5X0ZqUjBKWXczWEl6amNkTXE3X3BKTUFVXzJDbzhYMnMxLUNVbEUwOFIzeVdKN1ZYUThpbXk2Y2pYZkpFVGJDMHdsUHdNTHlBMXAwa3hRTE1lREhEeW8wN3hW?oc=5"
+        },
         {
           "title": "[오늘의 증권가 콜] 증권가, 반도체·원전 종목 눈높이 낮춰…삼성전자·한전기술 목표주가 하향 - 한국경제",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxUzVjbnNfRmRYQkI2bkJRTlRjWlQxcXdTMnhWbHY1Q0gyVEhVWmZ6RGtNRkEwS2VORDZpWjliZElENWVhSmRHdHBpWkFHbGZvTTQyUmlnenlwZw?oc=5"
@@ -1863,10 +1867,6 @@
         {
           "title": "헬스케어·기술주가 초대형주 부진을 상쇄하며 월가 소폭 상승…금리 인상 전망은 여전히 유효 - TradingView",
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95MWUtWGpLWFRwUDNvNENzTlNVY01ZTnhBYkFKQUhsbWlpdTZkeEhRczBRNlA0Y08tWmxwU1BUR2p2bFlXVmllOVFvQjRkTlF1X2hpT2N2ZEVWYkIwaC1Dd3pxcmthY280VTh6dTQ1elN6UEM1RmV3?oc=5"
-        },
-        {
-          "title": "크리스마스 앞두고 월가 상승, 기술주가 지수 반등 견인 - IDNFinancials",
-          "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQRDdZa2dQX0RQYnpINVVGY29GMEdRNko1Z0lXLXhsUzNKZm1jVFhqLUstczdNZm96VzdFQnRXanhES2YzQ1QxS2VGMHJTa2JqeTk3dmc1b3BzU19CZHU1WjM0T3l6Y3luWl8yN2ZaOGc5OW5xUzAtZTNpc2xLb0M3RFF3T05DNzE1MmtSNXkyekJHTkZ3eGtLQWJTOG8wME95Ym10dHc1WmY4bjFwekkyZHRXR2RvcHg0UnZobWRCdG4zUU00TzhPbkNVemFZOVoyUHdtWVpyZ1FVRnh3WnZpdnVubVNEQXVvTWlNRm1CSFhKZllYQU9ubEdoc3dwdExWYXo5aWM2NERtLU92c25rQnZDejdQbC1pSGVOeGY5QUo1UkFsMjZrTEt2Uk05VlpRRExCSk9kTnd3cGltMkFiTVEtUUJhTE5lb0J0Z1FwUmotTlpoanM1OWlTbWFPZWtLNU5CRHpZcnI?oc=5"
         }
       ]
     },
@@ -1874,32 +1874,32 @@
       "group": "미국 섹터",
       "name": "금융 (Financials, XLF)",
       "ticker": "XLF",
-      "price": 55.85,
+      "price": 55.97,
       "prev_close": 55.98,
-      "change": -0.13,
-      "pct_change": -0.24,
-      "volume": 8335409,
-      "momentum_20d": -1.42,
-      "momentum_5d": 1.63,
+      "change": -0.01,
+      "pct_change": -0.02,
+      "volume": 14853800,
+      "momentum_20d": -1.2,
+      "momentum_5d": 1.86,
       "obv_signal": "매수세 강",
       "flow": "중립",
       "flow_basis": "가격 모멘텀(후행지표)",
       "investor_flow": null,
       "cycle": "-",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWyzveKjcmCbMgJi6Rv, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCrtwBtzDPVDwQD7nZ3, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
+          "title": "메리츠금융지주 주가 상승 중 - 아시아뉴스통신",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MWXFCSWpPb0dkRndyNy1iaTVwbmhPeVZsN2d4OG42Nlo0czQ2RkZlNkw0NTBFZEY0cTlHUVBHWTNHclpaOTBqcGpWUU5Ga2VleUlGOXh2NzRKaXMx?oc=5"
+        },
+        {
+          "title": "씨앤씨인터 주가 급락에 LP들 '한숨' …인수금융 신용보강 우려도 - 아시아경제",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MTDdEZ2c3VDNHNmI5UTZDcXFSU3lCbjRWUkY5a2lRbE0wTGFTQVVNSHBKekM5VlhEOENValNGcmtCb0lBMG1nSzg5MW40VW1jLXBpVEc0VmJjUW9PU3FlME53?oc=5"
+        },
+        {
           "title": "부산·경남은행 통합 논의에도 BNK금융 주가 ‘횡보’ - 부산일보",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsVktzNmJMNVBfYkR3ZVppMm13UnNPLTJvZ1JSRmxvbU43ZmJNOE9ROFMzcmliSkRnZHJxcXVXbzRKZE5mUXU0Vk1fNmFCMnNqV3daMTB3OV9tenJfR2FKQ3FISDNUdXlLNDdHMEdpMl90Yk5KSkxMNw?oc=5"
-        },
-        {
-          "title": "불확실성 큰 내년 금융시장···금리·주식 향방 ‘오리무중’ - 시사저널e",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13WTViWUIxMnM4aXlGYVkzREVyUUFyY25qT1lienlDYkRBcjNHZHZfekFpRzh5NzQ3amR1S1ZER2c3ajN2c3ctRW9pTTlnaW5MdmNrek13bExkczlXRWtKckpoVVpWak4xbmltTHBlaE9GQdIBdkFVX3lxTE9jUFNoR2w5M1ZYSXFYbWVwNy1qYTBYeGZPd09TZ1lMT0ZNOVBWQUJJTmxMNk1aTnhyR3ZOUmduWnZFczNDem5IeVdtTVZQTDNiOFdRVzRwM2VIWVUyU3o1Z21MZU93QzNiN1pXT2dPQ2ZmSkYtNmc?oc=5"
-        },
-        {
-          "title": "[장중수급포착] 하나금융지주, 외국인/기관 동시 순매수… 주가 +1.33% - 뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40eGpjNkJZSlVvQVZGMVp3dEs1eHVpQ3N0Q1pQeTh5NGhtM1l5eUpRRVZfZ296R0ZjWnJ5STFFaXMwVjMyVlJzNWdQRG5MOHd1OGxDcmpxa3MxOW1x?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IOWNpbnpycmJIMUlJLWozMFY0b2NGMm5TeW14eU8yVWppVko0X3g5VWU4cy0xSUxnanhlQkU1S3EwT1RCZ3RVRFdlMTYwSlhNX0dVRnZ4d19DVmRpbElxdE9LVnNWOWZ4Y1pnZEh3ZEhDSnlv?oc=5"
         }
       ]
     },
@@ -1907,32 +1907,32 @@
       "group": "미국 섹터",
       "name": "헬스케어 (Healthcare, XLV)",
       "ticker": "XLV",
-      "price": 181.45,
+      "price": 181.71,
       "prev_close": 181.35,
-      "change": 0.1,
-      "pct_change": 0.06,
-      "volume": 3166722,
-      "momentum_20d": -0.61,
-      "momentum_5d": 1.9,
+      "change": 0.36,
+      "pct_change": 0.2,
+      "volume": 5377500,
+      "momentum_20d": -0.47,
+      "momentum_5d": 2.05,
       "obv_signal": "매수세 강",
       "flow": "중립",
       "flow_basis": "가격 모멘텀(후행지표)",
       "investor_flow": null,
       "cycle": "-",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWzAeXvWTxqXGeW371w, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCs3QBSWRM4UgUYjerC, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
+        {
+          "title": "[장중수급포착] 차AI헬스케어, 외국인 5일 연속 순매수행진... 주가 +5.64% - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zTm00Y3Q1VFprMG81NTU4dVVHSWVqZ3BNRXE0MTZHLXdIbmVKaUtKNUdNV0lIa2tKNExRWVV5RWdmS0V6ZzB0LUxuMFJfR3dmMGR4TFUwMU5qNXJB?oc=5"
+        },
+        {
+          "title": "차바이오텍 주가 훨훨…세포치료·재생의료 기대 다시 커지나 - 핀포인트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WRjYxcWRxWVRrcEVfeXFXQ05BRGh1SF9yM2xha05MaHpZNm12T0hPdGJUNkpQZ3VIRDJsVVNrNHhfVUJoTURvRGdSQjN0bENoa3d0MTlVOFBYOVZWZVpWWFZ0bk52Y1NsX0UxYm5SOW9xZXM?oc=5"
+        },
         {
           "title": "HCA 헬스케어(HCA) 주가는 현금 흐름을 기준으로 볼 때 공정 가치보다 44% 낮을 수 있다 - Simply Wall St",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSzYxdHhPYVo0OEJQcTYwdDRsQk55WG9PRmtEVExxc3MzSHdjNFRwZUVId0JiemR3TFNFVUpwR0NjbWxrOF8wVjU0bVdoWFh6Yjg1cVdZQUlnMm43dVhEMEdaLWNxa19LZGVYS1VPdmJrNlQ4VG1ickMzQ1l6cUVfOE8xNEtjeG1DeVpWZ2xoYjZEb29OeGfSAZsBQVVfeXFMT3cxWHpTbjBSQXhkRXR2THNYUXZUWGFsUDJxS1lLMk9pQlRqa2RzOWNvYUhmSWFFdEpYYk96eHN0T2hQM2pCZjd3UjlwdUYwLTBiYkRQTWh0Zm5xY1hjTXdMR2FCOC1BSWg4bXB3RjlYM1JHSkZWaVJDT0dpc0NfaEJCTUdKUjMxYnFDb24yOUFGR3NLYm1QQ0Q2R1E?oc=5"
-        },
-        {
-          "title": "헬스케어·기술주가 초대형주 부진을 상쇄하며 월가 소폭 상승…금리 인상 전망은 여전히 유효 - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95MWUtWGpLWFRwUDNvNENzTlNVY01ZTnhBYkFKQUhsbWlpdTZkeEhRczBRNlA0Y08tWmxwU1BUR2p2bFlXVmllOVFvQjRkTlF1X2hpT2N2ZEVWYkIwaC1Dd3pxcmthY280VTh6dTQ1elN6UEM1RmV3?oc=5"
-        },
-        {
-          "title": "(2026 바이오헬스 결산)주가 급락·파업·임상 실패…바람 잘 날 없었다 - 뉴스토마토",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xdHZkYWxnX0hPMjNIN3NCa3hTODlKYlpZV3pzZEJqS2RINlUxMDh1bzVPWUZkVG5pcEpyWkRwZ1NnQWNfb18zWGNTTkdjMlljb1Y3QV9OdjlJSm51SXpIbg?oc=5"
         }
       ]
     },
@@ -1940,32 +1940,32 @@
       "group": "미국 섹터",
       "name": "에너지 (Energy, XLE)",
       "ticker": "XLE",
-      "price": 63.03,
+      "price": 63.11,
       "prev_close": 62.3,
-      "change": 0.73,
-      "pct_change": 1.16,
-      "volume": 16134500,
-      "momentum_20d": 1.97,
-      "momentum_5d": 4.09,
+      "change": 0.81,
+      "pct_change": 1.3,
+      "volume": 30264400,
+      "momentum_20d": 2.11,
+      "momentum_5d": 4.23,
       "obv_signal": "매수세 강",
-      "flow": "중립",
+      "flow": "자금 유입",
       "flow_basis": "가격 모멘텀(후행지표)",
       "investor_flow": null,
       "cycle": "-",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWzM6LpJbmxgPeD59Df, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCsBwdpKz4tdCGrkx1B, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
+        {
+          "title": "고래 싸움에 신난 개미들…주가 74% 폭등에 \"흐뭇한 연말\" [종목+] - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12eWl2RzZQOERLcThWN0tHSlQxY29panoycTRBbDZ5NFh5M3hYaURFVmJRVlJDbHBUSkJTZXdHX3RlVWpvUlZnWHp3UnphZnoxeW5RRzNUVDFYQQ?oc=5"
+        },
         {
           "title": "아레스, 美재생에너지 XPLR 인수 합의…XPLR 주가 96%↑ - 연합뉴스",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91MUdKZF9nX0szUDJYb1JPU253Wjc0Z1R1cEoyRG4xNmZJY2QyVWRkUU5nd3QyTGpCMlZXMDVyQjM1Nnc4VmFId1d5Zzl0MGVKeTV1a19CQ3UwazTSAWBBVV95cUxNTWdNOW55ZDl5RTZWVnpyN0xPLTBGZW9VQ1YwaG1VNTVhelJ1VEtGWHNDZ3JWbmFBZWhsNF9ueVBfNmFTemRYZTlocTl6ckNYRy1JM2ZGaGkyeGR0b21iSkw?oc=5"
         },
         {
-          "title": "[장중수급포착] 지엔씨에너지, 외국인/기관 동시 순매수… 주가 +8.52% - 뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyTUhQNV9NdzFiaU53U2duN1Jvek5zV0FfcVkxOFFvQ2NTaUlWRDl2Y0FCb2V0UmNZaEVnRUk3SklCZ3hNSXBHcDZwbmhZRUM2b3FWZlNkMEhfaFNo?oc=5"
-        },
-        {
-          "title": "[부산 변호사 한병철의 인사이트21] 블룸에너지 주가, 최대 실적에도 11% 하락 - https://www.newfilenews.com/",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ycU1lMWJEZkdZLThYTm5seVhiaGQxVU9qRFU4YWVrUnZzUXc1Z3lUN0Z2VHY5dVAyX0lDNG5fSkxxaVZMY1FoSVBnd0UyVnFvWlVIcmtGQkxlNUotdTRFdU5hdG13Yi0wRkw4eXln?oc=5"
+          "title": "한화솔루션, 대량거래와 함께 주가 급등...정부 정책에 투자심리 고조 - 증권일보",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91UUQxMXd0VUJ6a0JKTFNFUUlQN1dCSkM4M0czLWpJWTNtcG0xSm43Q0hubWJaSjRSb182Tkwwako0WTIxWW9COGRTZGJyUkkxaE5JRjNUZ3M0RXg1QmhZaA?oc=5"
         }
       ]
     },
@@ -1973,32 +1973,32 @@
       "group": "미국 섹터",
       "name": "임의소비재 (Cons. Discretionary, XLY)",
       "ticker": "XLY",
-      "price": 118.0,
+      "price": 118.42,
       "prev_close": 118.51,
-      "change": -0.51,
-      "pct_change": -0.43,
-      "volume": 1677450,
-      "momentum_20d": -1.68,
-      "momentum_5d": 0.39,
+      "change": -0.09,
+      "pct_change": -0.08,
+      "volume": 3994400,
+      "momentum_20d": -1.33,
+      "momentum_5d": 0.75,
       "obv_signal": "매수세 강",
       "flow": "중립",
       "flow_basis": "가격 모멘텀(후행지표)",
       "investor_flow": null,
       "cycle": "-",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWzWhY3Z7iniFAHZvK7, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCsKy5w1YDghQ6ZaA1j, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
           "title": "스티펠 \"내년 美증시 상고하저…연말 S&P500 7,000 전망\" - 연합인포맥스",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5odk5seHNhSmVXeEdHN01hekI1ZVVBSWdhZWJTSEZSOE55V3JUNG0xblg3akxhTmZQQWQzN243blY0Y1FwZVRRaEp5c0lmVmF0ZFFUNGVWS3BheUlyQ05ra0o2WkF3T05KV2YyMUJNMTTSAXRBVV95cUxQQWFKSzcwYlVNXzI1ZURZRlluY0RGS2ZqSFNWM05XUElFcVljTHIzTUVQSWt4dmg4MmhlanZRUVVKc2lxY3dNNmU5OHRfcEgxcjVTNGxyOXM3QUVGMXFrTDI5bHFxU3N3RHZfc0VVM09BNlRORg?oc=5"
         },
         {
-          "title": "[주린이를 위한 썰] 구글은 IT주가 아니다…S&P500 섹터 11개 읽는 법 - 자본시장뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80Yk9CUUxrREt4VDA5RW9SRDg2dFgzVlVxb09WR3RTZFdMS2hsclJIMy1wWm4zQTl4cW9UaGhWVWtwWG5mWEVFcS1Jai1mTE5yQkw2cjZpMmExNGkyd1Q5eWFEUjRNcE0?oc=5"
-        },
-        {
           "title": "나이키 주가 52주 신저가···임의소비재 부진 속 낙폭 확대 - Benzinga",
           "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxONEMwbE9KNll3QU5YSHU4UkJoZTFxdTZCOEZqdUxaV1B6Q19GMlNPc2E0UnlsNXZqbGdMMDdncFJWemF2UWZsd1BQX09aemdRVldtVXR2czBSNWRZd3lXYlJ6dGZjNEhrVmZBOUlWSDcwbEVIVklGNFFHUEJzUWdobjUxNzc5NXNGVGkzZHJncHQ0WmgzeEd3U21kd3piM1E1TERkekxvYUVwenR4dmxmaUNxR1p5dmk1MW1yN21qZUdMM1FnNy0xcnl1dmIyMnByTE5BVXB4SVFTUHRkZkZZZ01CMWVUQ2M4a2tHU185VThxRVlFaFZzVTZXN29ja3VCUUNjLXJOekV3YTYwWGFjTjc3a0xjVGp4QmxZbzBaWVVQZ2dmUV81WTJ6R3JwSFpVUERZanFPT3AwVUFsMHBKdHZaNA?oc=5"
+        },
+        {
+          "title": "[주린이를 위한 썰] 구글은 IT주가 아니다…S&P500 섹터 11개 읽는 법 - 자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80Yk9CUUxrREt4VDA5RW9SRDg2dFgzVlVxb09WR3RTZFdMS2hsclJIMy1wWm4zQTl4cW9UaGhWVWtwWG5mWEVFcS1Jai1mTE5yQkw2cjZpMmExNGkyd1Q5eWFEUjRNcE0?oc=5"
         }
       ]
     },
@@ -2006,20 +2006,20 @@
       "group": "미국 섹터",
       "name": "필수소비재 (Cons. Staples, XLP)",
       "ticker": "XLP",
-      "price": 89.0,
+      "price": 89.24,
       "prev_close": 89.29,
-      "change": -0.29,
-      "pct_change": -0.33,
-      "volume": 3023334,
-      "momentum_20d": -1.44,
-      "momentum_5d": 1.99,
+      "change": -0.05,
+      "pct_change": -0.06,
+      "volume": 5867300,
+      "momentum_20d": -1.17,
+      "momentum_5d": 2.27,
       "obv_signal": "매수세 강",
       "flow": "중립",
       "flow_basis": "가격 모멘텀(후행지표)",
       "investor_flow": null,
       "cycle": "-",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWzgsicypQX1ZzunJ6U, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCsUMN9mgp5mSoFejmx, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
           "title": "[마켓톡스]뱅크오브아메리카, 2027년 美 필수소비재 최선호주 11개 선정 - 이데일리",
@@ -2039,20 +2039,20 @@
       "group": "미국 섹터",
       "name": "산업재 (Industrials, XLI)",
       "ticker": "XLI",
-      "price": 168.63,
+      "price": 169.13,
       "prev_close": 169.66,
-      "change": -1.03,
-      "pct_change": -0.6,
-      "volume": 2041118,
-      "momentum_20d": 1.34,
-      "momentum_5d": 1.13,
-      "obv_signal": "매수세 강",
+      "change": -0.53,
+      "pct_change": -0.31,
+      "volume": 3741500,
+      "momentum_20d": 1.64,
+      "momentum_5d": 1.43,
+      "obv_signal": "매수세 약",
       "flow": "중립",
       "flow_basis": "가격 모멘텀(후행지표)",
       "investor_flow": null,
       "cycle": "-",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWWzruUJsGcv3YZ4fzoY, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCscUGemEwBSoN7ozwV, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
           "title": "InvestingPro 적정가치 분석 이후 TYM 주가 64% 상승 By Investing.com - Investing.com 한국어",
@@ -2072,32 +2072,32 @@
       "group": "미국 섹터",
       "name": "소재 (Materials, XLB)",
       "ticker": "XLB",
-      "price": 49.78,
+      "price": 49.98,
       "prev_close": 49.87,
-      "change": -0.09,
-      "pct_change": -0.19,
-      "volume": 3599554,
-      "momentum_20d": -3.19,
-      "momentum_5d": 1.89,
+      "change": 0.11,
+      "pct_change": 0.22,
+      "volume": 6053200,
+      "momentum_20d": -2.79,
+      "momentum_5d": 2.31,
       "obv_signal": "매수세 강",
       "flow": "자금 유출",
       "flow_basis": "가격 모멘텀(후행지표)",
       "investor_flow": null,
       "cycle": "-",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWX13EKsBh1c9GKUZHqi, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCskqojEwwuCWUwTSmz, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
+          "title": "오성첨단소재 주가 상승 중 - 아시아뉴스통신",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaWW1hT1czMVNac19ybVNFekFhUVlLMmxkbmRMM2V2c1lIUWNfRjZ6WnR5bEhzRUZ6bmdSZHNOUGt6NFNzX0cwNWVNelMxNHhSMXl2WmZTQVhEdGFS?oc=5"
+        },
+        {
           "title": "배터리 소재기업 신용등급 하향…주가 회복 지연에 반대매매 우려하는 개미들 - 아시아경제",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xRFQxVWtPaktXTkFvTl95UGtGVWE3elBMc0ltQmxTWnRSdkN1ZkZsLVhzZEVOY0xxSWJWMG1tLTB4SlFwSnRYT3FzTV92Ykl5aVRkY09FX2l5QkRIMGwtSw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZGg2NlFKOVNrcHpJSnk0bjN2TDNUNXowNFlmYWRDMkJpRjBmN1ZqVFd6SmlPWGpDVjduLWlGUXViRXlIVXZWODhrZjY5bXlSOEktMmxVNHlJZm1xcGlNOG5mZmtuRnBkQWd1TUJCajFhMkd6MkNRSzZTMVZCRVMtY0hB?oc=5"
         },
         {
           "title": "배터리 소재주 또 조정…주가 회복 기다리는 투자자들, 실적 개선은 언제쯤? - 서울경제",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95eTFDdUd2eEhrOGFqUVJRVl9EUXlZTS1IQll4ZWtyRGJhNHRoY3FJaVg1Si1UaTBOX01MOWt5bWVrNFlxTEVjaFZWZ0FHNlIzenfSAVNBVV95cUxQc0ZDSjVzTnU1N25xbV96Z0lTT05sb085UmJJbmNGQzExOHZUYmRDQXF2RzA5a0pqWUpOV29LMmRuVnJBaUZXUlJHU2E0M0ljaG1oVQ?oc=5"
-        },
-        {
-          "title": "에이치에스효성첨단소재 10%이상주주 에이치에스효성, 소유 주식 수량 2만4821주 증가…소유 지분율 0.55%p 상승 - 디지털투데이",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MdTNkcE1lY0lBWU1wR1Z0SEtQR2lGdU9pLU9wdTQtbjJxZm9sazJhaGhObmJzbWZseURYLVFJdzRWeTI5UWQyMFZGYk9hTGhVU1NxZzZxdG1JZlkzZGVYbDVsY2JMU1ZPbWhCVUgwbG9WNWhwTUx0bHktOA?oc=5"
         }
       ]
     },
@@ -2105,32 +2105,32 @@
       "group": "미국 섹터",
       "name": "부동산 (Real Estate, XLRE)",
       "ticker": "XLRE",
-      "price": 44.85,
+      "price": 44.87,
       "prev_close": 45.18,
-      "change": -0.33,
-      "pct_change": -0.72,
-      "volume": 3000792,
-      "momentum_20d": 3.67,
-      "momentum_5d": 2.08,
+      "change": -0.31,
+      "pct_change": -0.69,
+      "volume": 5022800,
+      "momentum_20d": 3.7,
+      "momentum_5d": 2.12,
       "obv_signal": "매수세 강",
       "flow": "자금 유입",
       "flow_basis": "가격 모멘텀(후행지표)",
       "investor_flow": null,
       "cycle": "-",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWX1ETFxPgnCeGVtznmv, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCsuEL81WZACrgoYoDs, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
+        {
+          "title": "올해도 반복된 ‘부동산 불패’…코스피 7할, 전국 집값 상승률 하회 - 아시아투데이",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DbEZ5LUJjazdOaEN0M2tyMU9hZEdNWFVnYzA1ZmJhNWtrcjZqaDdxdjF0aVNrY1pMWGxMcDFLMFJlOE9WS3k4QXZjd2ZWMjFuaXVSd1VOTmVkb25hYXROdVFzZ01WSFNfWm9uT0tR?oc=5"
+        },
         {
           "title": "롤러코스터 주가에 부동산도 영향…‘주식 팔아 집 매수’ 줄었다 - KBS 뉴스",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0ZUFSRjZvUExPWEVOOTltczlNNGN0U3o5QWpoOVBsbnVxYVNpVkxlYS1EdzJGaFEwcUE5OGlRM0VENkdMTDhZdWFOMnJiQXdPSGhzOEtTNzh4bHc?oc=5"
         },
         {
-          "title": "[이슈픽5] 아파트 평균 6억 시대···주가 누르기 방지 TF 가동 - 시사저널e",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rMjY1RWlrUkY2dTF2T0oydUY0V2F5cHpHTlpna09Qa1QxdFZvYm5kQl9YdlBTUFFJdDFRTTFHRFFKOEZwRjE3Y1pJQ19BbWRqWm8zVHVZUHpwSjRyekYzN1Q1WHQtVVNaR1BzZW51cnBNUQ?oc=5"
-        },
-        {
-          "title": "李대통령 \"주식시장 조만간 필요한 조치…부동산 진폭 줄여야\" - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RVXB1dVRiSjUxVVJ0RG1CSlB2RExmSWkwMExQX19XMmpxU2t6QVlsNXlvVUxUaVFkekUxNXhFWTFWY0dEYXlmYjA5RkV5bjNkWVExX1hGVUM4bm_SAWBBVV95cUxOUEtqOHlYRDBVTkpOR2hycE5xYjFIMW9vRk9MdlJGLUtwalhtcnRqSHRQYkd5UEk3c2xMWU5QN1c5dVlGRXhyVi11eUNVS0pUVEQ1aFM4alkzaTJMS3o4WXg?oc=5"
+          "title": "주식·금·코인·부동산…한국 ‘버핏·린치’가 손사래친 딱 하나 - 중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FUzJVb3RTb3hPRWJ3QkpUTE1KSTRkd0xlLV9hVGNab3Y4cDdCWXlJb2RUSkpLczB5NnM1YTJjamlnLXluS1dLMkJmMGNnNUtwX0txYV9n?oc=5"
         }
       ]
     },
@@ -2138,20 +2138,20 @@
       "group": "미국 섹터",
       "name": "유틸리티 (Utilities, XLU)",
       "ticker": "XLU",
-      "price": 43.47,
+      "price": 43.59,
       "prev_close": 43.63,
-      "change": -0.16,
-      "pct_change": -0.36,
-      "volume": 5932031,
-      "momentum_20d": 0.62,
-      "momentum_5d": 1.48,
+      "change": -0.04,
+      "pct_change": -0.09,
+      "volume": 11164900,
+      "momentum_20d": 0.89,
+      "momentum_5d": 1.75,
       "obv_signal": "매수세 강",
       "flow": "중립",
       "flow_basis": "가격 모멘텀(후행지표)",
       "investor_flow": null,
       "cycle": "-",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWX1Q1VGMWjsEVChceph, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCt3aNhMuR2pPBMERnh, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
           "title": "올해 中증시 희비…AI주 지고 유틸리티주 떴다 - 연합인포맥스",
@@ -2171,32 +2171,32 @@
       "group": "미국 섹터",
       "name": "커뮤니케이션 (Communication, XLC)",
       "ticker": "XLC",
-      "price": 115.81,
+      "price": 116.02,
       "prev_close": 117.0,
-      "change": -1.19,
-      "pct_change": -1.02,
-      "volume": 2097028,
-      "momentum_20d": 6.34,
-      "momentum_5d": 0.5,
+      "change": -0.98,
+      "pct_change": -0.84,
+      "volume": 4832500,
+      "momentum_20d": 6.53,
+      "momentum_5d": 0.69,
       "obv_signal": "매수세 강",
       "flow": "자금 유입",
       "flow_basis": "가격 모멘텀(후행지표)",
       "investor_flow": null,
       "cycle": "현재 싸이클",
       "confidence": 3,
-      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWX1ZcgpZtKEbov2yAtA, path: /v1/messages, type: invalid_request_error)",
+      "news_summary": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCtBimXieY94Du16UwB, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
           "title": "\"아직도 쓰나요?'…코로나19 이후 잊혀졌던 회사, 1년 만에 [핫픽!해외주식] - TradingView",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pTjU5OEhHRUlOcnZsbjlHYjdDX09QMFpPUzNSOHJ4blZuRFY0eThqX1FIZ2g1YzZGeDhzUmFncl9JRk5wSHRHbWZvamxlOUNjZ2tPM3paVWdzSXZVS0E1SWMxdTB4MndC?oc=5"
         },
         {
-          "title": "버라이즌 커뮤니케이션, 광섬유·주파수 확보에 80억 달러 - Investing.com 한국어",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zZ1Bkc180Q3FDYzBpbDV6b1lnVUxzVnNIVHR6MERmYk5qQy1iZ1RoV3RESnlQeFMwNGNfMlBWWjM4Z2hSZ1o5Ymh3ZlBUOFdPOGtodzl0b0Z0RW1RYlZxaC16UE41MzQzaG1iQmxzamc?oc=5"
+          "title": "버라이즌 커뮤니케이션 주가, 오늘 하락하는 이유는? - Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oQVdrS25BVGJFN0VtSG9qMGRjMUN6bllpX1EyakczRm9RM2hxeU1iYS1HUFVmalRpeGlHcWd2dUk1MVpjdGVxRkdwM3lmRk9BYnU2RGloMFNlcndxVlVSZEV4WXJJNDZfYnhLSjUwc0dGYi1OUjNZ?oc=5"
         },
         {
-          "title": "[인도 특징주] '동전주' 바티아 커뮤니케이션, 올해만 108% 폭등…52주 신고가 - 뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEamlPNzdOSXNnbTh6ZjVJUFdnMTRnNEE0dU01MHJVb3ZaRzJkNnhxT2VPTlgya3FWY2ZJT0xHaGJOdUVPNUlXWkJEMXhaYjZnNjR4TmlTcnhndHR5?oc=5"
+          "title": "차이커뮤니케이션 주가, 상한가... 무슨 회사길래? - 금강일보",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UM1VGaUxiQVhoSHF5MjR0WC10NG5ld2w1QXpHaFNsU3B5UzhPWVowak1scFB0VEl0bFhzQXN5SjNMVHVQTHNuQlF6UXZEMVdwTnNvUEdpUTAxd1BoTnlkLVpaX0tFczRveVE?oc=5"
         }
       ]
     }
@@ -2207,7 +2207,7 @@
       "event": "미국 6월 고용보고서(비농업고용지표) 발표",
       "affected_sectors": "",
       "impact": "중립",
-      "comment": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWX1j7SKyYzMz9V3HDvp, path: /v1/messages, type: invalid_request_error)",
+      "comment": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCtKETh4gcbZUSkoKgq, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
           "title": "美 6월 비농업 고용에 대한 전문가 시각 - KB Think",
@@ -2218,8 +2218,8 @@
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pS0Y3amhvMzRWdlp1Vi1CVHZLaTJVTHhIVFV4bG0yeDZBX0JfVjYzY011Mk5XMzU4cVdwWFRITkVkZHQ4TW4zRW5jQzdNdk16Z3FSa2dreFNGbVhL?oc=5"
         },
         {
-          "title": "오늘 밤 미국 고용보고서 발표, 금리 인상 우려를 다시 키울까 - 네이버 프리미엄콘텐츠",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iVVpqeVhaQVNjWXhSTmpHdEFwREp0MmVkQncxZlVHSnVibkVwM2xZUzdVT3dqeTg0TkxnamFaNHJNb0dwdTh5cUpLNzlPd0VCRXJxMkZjM3ZIcDVuMHRoQ0dLSzVLdVFSdjZRT3FZaFY4SElHZkl0T00yYTRHQQ?oc=5"
+          "title": "美 6월 민간고용 9만8000명 증가 그쳐…예상 밑돌아 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yd1hBdTlvYTltUzhQc3FyeFN6LWNOYzhRWHZCejZVd2lWbmdqaTFiMm4wR2RkVnNNcTZXdVJVNDVPaWk5OElkZXlWTUd0NUJDRy1ZSGdYX1dKQQ?oc=5"
         }
       ]
     },
@@ -2228,19 +2228,19 @@
       "event": "미국 6월 CPI(소비자물가) 발표",
       "affected_sectors": "",
       "impact": "중립",
-      "comment": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWX1uJ7ixZp5JrfTf6Nt, path: /v1/messages, type: invalid_request_error)",
+      "comment": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCtSjQct75RKrvVQCp3, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
+        {
+          "title": "美 7월 CPI에 쏠린 눈…\"둔화 시 코스피 반등 계기될 수도\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKZHk0SjZ2WkxVSmNDQ1hYNjdoTDBhbHBxR2pnUGJuZnBKcjRpRHJtSkl1UDVNZnBEWXhkaDhtOVlBbEtrQ3lZLVgyVG03TGxQd3ktWE05NHZZYTjSAWBBVV95cUxNTHhsOGZEX3JqV1YxbDFvVTU5ZWNqbFpUTXd2MWt0enlHdzJJZUNuTlVvTFAxNEM1TW8xeExaUThJa0tnSlRhekVGaWJrVTBTbW81NUFuWXl1RFAzdEpscjU?oc=5"
+        },
         {
           "title": "[국제 경제 흐름 읽기] 휘발유값이 끌어내린 미국 소비자물가⋯연준 추가 금리인상 영향 미미 - 포커스온경제",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HMVdHdmVCZXAzSm55ejFBRFduNTRraHZ0ellyRW1wTGkwbFRIQ1plZXNOb2ZzdmV6Y0ZTWksyV3l6cEJ1bEZvbktZd1NjVEc1a2UtSDM2aHNDeVhGSW04aA?oc=5"
         },
         {
-          "title": "휘발유값이 끌어내린 美 소비자물가…시장은 '덤덤' - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hYkdjUXZ3UmtCeTZIdU1rRktFenlTT0dRRXMxbDYwVU92M0xPQWVtQ1dMaHJVb3pSUjJhcVkwaExrUVUxTENQeGVzTF9qVElwdlM1N0MxRmlFZw?oc=5"
-        },
-        {
-          "title": "미국 물가 6개월 만에 내렸지만…연준은 내년 추가 인상에 무게 - 중기이코노미",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xMVpLcFZianhVODNUQTlaNFVTQU1zbWJya2tKbkhyVXJtUnlFRUZfclViMFE1bTMycm84ZHY2Y0RIdEI4RXBINDZ2d20wME9UajhqMmNSSGVQY0JTT2JOZUhCMWRmNzVuSVE?oc=5"
+          "title": "미국 6월 CPI 발표, 3.5%↑…나스닥 선물 상승 - 에너지경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JTWdWSUpTbmRMOE1HV1QwR1FVZTlhOUstZmdLeGV2Z3c5R0g5MmJxUUNTV1N3WlFHbEFmcDMxME5qNE9seUlZenZYc1dxa3c0TmpmeFZQcTFRWkk?oc=5"
         }
       ]
     },
@@ -2249,7 +2249,7 @@
       "event": "2분기 실적시즌 개막 (JP모건 등 주요 은행 실적 발표 시작)",
       "affected_sectors": "",
       "impact": "중립",
-      "comment": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWX23YTRwsYL98fsfyA5, path: /v1/messages, type: invalid_request_error)",
+      "comment": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCtZoKDHzoD5ai1SQ8J, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
           "title": "美증시, 3분기 실적이 계속 떠받칠까…\"이번주 판가름\" - 마켓인",
@@ -2270,7 +2270,7 @@
       "event": "FOMC 회의 첫날 (금리결정은 익일)",
       "affected_sectors": "",
       "impact": "중립",
-      "comment": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWX2BVSehMC68adbpnvQ, path: /v1/messages, type: invalid_request_error)",
+      "comment": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCtgthXtUqX7fWX19WT, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
           "title": "연준 금리 인상 시 벌어지는 일: 2026년 전이 지도 - FinanceFeeds",
@@ -2283,7 +2283,7 @@
       "event": "FOMC 금리결정 발표 및 의장 기자회견",
       "affected_sectors": "",
       "impact": "중립",
-      "comment": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWX2LerPN7WJBByjcwsj, path: /v1/messages, type: invalid_request_error)",
+      "comment": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXCtp543LvjyPS7ZSEi7, path: /v1/messages, type: invalid_request_error)",
       "headlines": [
         {
           "title": "연준 3개월만에 또 0.25%p 금리 인상 - VOA 한국어 홈페이지",
@@ -2294,8 +2294,8 @@
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tS01ldUlxQVRRSlFTdXhySE9TYm1jeWxVc1FzS0NHLWRhQzQ3X1hoYmREbDBnR05sTmgtbjlYSW5aX2NRM0ZFOFRsZ0hMNTdrY0QwSUFJdzExUnPSAWBBVV95cUxPV1h0MTY2VnZmMktBN3Q4aFBsN2M1UkRIN2l1d0lPRXg0THdiUTd0cEFLSlhSM2N6dkR1LXBKMVVqU2Jsd00yNXVZZzFFaEF5dk1TRGpWZ1E2WFFwOHBBQ04?oc=5"
         },
         {
-          "title": "[오늘 주요 경제·암호화폐 일정] 케빈 워시 연준 의장 기자회견 外 - 블루밍비트",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zYk9xZVJaaTRoV1ZyYVVhTHl5UlB2Nkt5Q19jSHk2SkNrbHYtVUVjTTBJTEQyLVRRWU1kZGRid2Jfa2UyVU1uc1hLU19nWXgt?oc=5"
+          "title": "[거시경제] 12월 10일 美 연준 금리 결정...점도표에 쏠린 눈 - 디지털애셋",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mOTItajY5SXVnbksyZkd2WjduNGVnTEVkalFLdFlkbFN2VlhHYkswaTFCZGdna2pJZXBQZmVXWjkycHFYSjhvMzNsTGktb0k4NC16bzZOY2dLdWZaYW1EUjdxQXJmWE5haTdtcXBwVTllQQ?oc=5"
         }
       ]
     }
